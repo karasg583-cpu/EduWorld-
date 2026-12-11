@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduWorld | عالم التعليم</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#17243b}
+header{background:#102e59;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:27px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:8px}
+.hero{padding:65px 7%;background:linear-gradient(120deg,#12396c,#2678b8);color:white}
+.hero h1{font-size:36px;margin:0 0 15px}
+.hero p{font-size:18px;line-height:1.8}
+.btn{display:inline-block;padding:12px 22px;background:#ffca55;color:#17365e;border:0;border-radius:9px;font-weight:bold;text-decoration:none;cursor:pointer}
+main{padding:35px 6%}
+h2{color:#153b6b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:22px;border-radius:15px;box-shadow:0 4px 18px #152d5012}
+.card h3{color:#174b83}
+.card p{line-height:1.7;color:#53647a}
+.admin{margin-top:35px;background:#e7f0fa;padding:25px;border-radius:15px}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #cbd5e1;border-radius:8px;background:white}
+footer{text-align:center;padding:25px;background:#102e59;color:white}
+.small{font-size:13px;color:#64748b}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🌍 EduWorld</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#subjects">المواد</a>
+<a href="#admin">الإدارة</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>مرحباً بك في عالم EduWorld</h1>
+<p>منصة تعليمية تجمع المناهج والدروس والاختبارات في مكان واحد، من المرحلة الابتدائية حتى الثانوية.</p>
+<a class="btn" href="#subjects">اكتشف المواد</a>
+</section>
+
+<main>
+<h2 id="subjects">الأقسام التعليمية</h2>
+<div class="grid">
+<div class="card"><h3>📚 المرحلة الابتدائية</h3><p>دروس ومناهج وتدريبات للصفوف الابتدائية.</p></div>
+<div class="card"><h3>🎓 المرحلة الإعدادية</h3><p>شرح المواد ومراجعات واختبارات.</p></div>
+<div class="card"><h3>🏆 المرحلة الثانوية</h3><p>محتوى تعليمي ومراجعات للمرحلة الثانوية.</p></div>
+<div class="card"><h3>🧠 البكالوريا المصرية</h3><p>مسارات ومواد البكالوريا المصرية.</p></div>
+<div class="card"><h3>💻 البرمجة</h3><p>تعلم البرمجة والتقنية خطوة بخطوة.</p></div>
+<div class="card"><h3>🌐 اللغات</h3><p>تعلم اللغات وممارسة المهارات.</p></div>
+</div>
+
+<section class="admin" id="admin">
+<h2>لوحة إدارة EduWorld</h2>
+<p>هذه واجهة أولية لتجهيز إدارة الكتب والمناهج.</p>
+<label>اسم الكتاب</label>
+<input id="book" placeholder="اكتب اسم الكتاب">
+<label>المرحلة الدراسية</label>
+<select id="grade">
+<option>المرحلة الابتدائية</option>
+<option>المرحلة الإعدادية</option>
+<option>المرحلة الثانوية</option>
+<option>البكالوريا المصرية</option>
+</select>
+<label>المادة</label>
+<input id="subject" placeholder="مثال: اللغة العربية">
+<button class="btn" onclick="addBook()">إضافة إلى قائمة المعاينة</button>
+<h3>قائمة الكتب في هذه المعاينة</h3>
+<div id="books">لم تتم إضافة كتب بعد.</div>
+<p class="small">هذه قائمة تجريبية داخل الصفحة فقط. لم يتم حفظ الكتب على خادم أو رفع ملفات بعد.</p>
+</section>
+</main>
+
+<footer>EduWorld © 2026 - عالم التعليم</footer>
+
+<script>
+function addBook(){
+ const name=document.getElementById('book').value.trim();
+ const grade=document.getElementById('grade').value;
+ const subject=document.getElementById('subject').value.trim();
+ if(!name||!subject){alert('اكتب اسم الكتاب والمادة أولاً');return;}
+ const item=document.createElement('p');
+ item.textContent='📘 '+name+' — '+grade+' — '+subject;
+ const list=document.getElementById('books');
+ if(list.textContent.includes('لم تتم'))list.textContent='';
+ list.appendChild(item);
+ document.getElementById('book').value='';
+ document.getElementById('subject').value='';
+}
+</script>
+</body>
+</html>

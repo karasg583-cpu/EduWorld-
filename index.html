@@ -263,4 +263,66 @@ console.log("EduWorld Firebase initialized");
 </script>
 
 </body>
+<section id="library" style="padding:25px;max-width:1000px;margin:auto;">
+  <h2>📚 مكتبة EduWorld</h2>
+  <p>ابحث عن كتابك واختر مرحلتك الدراسية.</p>
+
+  <input
+    id="bookSearch"
+    type="search"
+    placeholder="ابحث عن اسم الكتاب أو المادة..."
+    oninput="filterBooks()"
+    style="width:100%;padding:12px;margin:12px 0;border-radius:10px;border:1px solid #ccc;"
+  >
+
+  <select id="stageFilter" onchange="filterBooks()" style="padding:12px;width:100%;margin-bottom:15px;">
+    <option value="">كل المراحل</option>
+    <option value="ابتدائي">ابتدائي</option>
+    <option value="إعدادي">إعدادي</option>
+    <option value="ثانوي">ثانوي</option>
+  </select>
+
+  <div id="publicBooks">جارٍ تحميل الكتب...</div>
+</section>
+
+<script>
+async function filterBooks() {
+  const search = document.getElementById("bookSearch").value.trim().toLowerCase();
+  const stage = document.getElementById("stageFilter").value;
+  const area = document.getElementById("publicBooks");
+
+  try {
+    const snapshot = await getDocs(collection(db, "books"));
+    const books = snapshot.docs.map(doc => doc.data());
+
+    const filtered = books.filter(book =>
+      (!stage || book.stage === stage) &&
+      (!search ||
+        (book.name || "").toLowerCase().includes(search) ||
+        (book.subject || "").toLowerCase().includes(search))
+    );
+
+    area.innerHTML = filtered.length
+      ? filtered.map(book => `
+        <article style="padding:15px;margin:10px 0;border:1px solid #ddd;border-radius:12px;">
+          <h3>${escapeBookText(book.name)}</h3>
+          <p>المرحلة: ${escapeBookText(book.stage)}</p>
+          <p>المادة: ${escapeBookText(book.subject)}</p>
+        </article>
+      `).join("")
+      : "<p>لا توجد كتب مطابقة للبحث.</p>";
+  } catch (error) {
+    area.textContent = "تعذر تحميل الكتب حالياً.";
+  }
+}
+
+function escapeBookText(value) {
+  return String(value || "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;",
+    '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+
+filterBooks();
+</script>
 </html>

@@ -66,7 +66,21 @@ footer{text-align:center;padding:25px;color:#64748b}
 <p class="small">سيتم إضافة الصفوف والمسارات والمواد لاحقاً.</p>
 </section>
 
-<section id="books" hidden>
+<section id="login">
+  <h2>تسجيل دخول المالك</h2>
+
+  <label>البريد الإلكتروني</label>
+  <input id="loginEmail" type="email" placeholder="البريد الإلكتروني">
+
+  <label>كلمة المرور</label>
+  <input id="loginPassword" type="password" placeholder="كلمة المرور">
+
+  <button onclick="loginOwner()">تسجيل الدخول</button>
+  <p id="loginMessage"></p>
+</section>
+
+<section id="admin" hidden>
+
 <h2>المكتبة التعليمية</h2>
 <div id="bookList">لم تتم إضافة كتب بعد.</div>
 </section>

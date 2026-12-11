@@ -137,23 +137,10 @@ return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',
   import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
   import { getFirestore } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 
-  const firebaseConfig = {
-    apiKey: "AIzaSyBkz8f921DspFYj8eOVCgqDwovqy1d8oJI",
-    authDomain: "eduworld-fbc28.firebaseapp.com",
-    projectId: "eduworld-fbc28",
-    storageBucket: "eduworld-fbc28.firebasestorage.app",
-    messagingSenderId: "437368019184",
-    appId: "1:437368019184:web:a9667754d58cf5d55f4a35"
-  };
-
-  const app = initializeApp(firebaseConfig);
-  const auth = getAuth(app);
-  const db = getFirestore(app);
-
-  window.eduWorldFirebase = { app, auth, db };
-
   console.log("EduWorld Firebase connected");
-</script>
+</scri
+
+  
 
 </body>
 </html>

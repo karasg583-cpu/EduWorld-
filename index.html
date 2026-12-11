@@ -3,34 +3,34 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EduWorld | عالم التعليم</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#f3f6fc;color:#17233c}
-header{background:#173c75;color:white;padding:22px 16px}
-
-    
-
-header h1{margin:0 0 8px}
+header{background:linear-gradient(120deg,#102e5c,#2866b4);color:white;padding:30px 18px;text-align:center}
+header h1{font-size:32px;margin:0 0 10px}
 header p{margin:0;color:#dce8ff}
-nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:white}
-button{border:0;border-radius:9px;padding:12px 16px;background:#2459a6;color:white;font-size:15px;cursor:pointer}
+nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;background:white;padding:14px}
+button{border:0;border-radius:9px;padding:12px 17px;background:#2459a6;color:white;font-size:15px;cursor:pointer}
 button:hover{opacity:.9}
-main{max-width:950px;margin:auto;padding:18px}
-section{background:white;padding:18px;border-radius:14px;margin-bottom:16px;box-shadow:0 3px 12px #142b5010}
-h2{color:#194681}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.card{background:#eaf1fc;padding:18px;border-radius:12px}
-.card strong{display:block;font-size:27px;color:#194681;margin-top:8px}
-input,select{width:100%;padding:12px;border:1px solid #ccd6e6;border-radius:9px;margin:7px 0 14px;font-size:16px}
+main{max-width:1000px;margin:auto;padding:18px}
+section{background:white;padding:20px;border-radius:15px;margin-bottom:17px;box-shadow:0 3px 14px #142b5010}
+h2{color:#194681;margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:13px}
+.card{background:#eaf1fc;padding:20px;border-radius:12px;text-align:center}
+.card strong{display:block;font-size:28px;color:#194681;margin-top:10px}
+input,select{width:100%;padding:13px;border:1px solid #ccd6e6;border-radius:9px;margin:8px 0 15px;font-size:16px}
 label{font-weight:bold}
-.item{padding:12px;border-bottom:1px solid #eee}
+.item{padding:13px;border-bottom:1px solid #eee}
 .small{color:#64748b;font-size:13px}
+.message{padding:10px;color:#194681}
 footer{text-align:center;padding:25px;color:#64748b}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
+
 <header>
 <h1>🎓 EduWorld</h1>
 <p>منصتك التعليمية الشاملة لجميع الطلاب</p>
@@ -44,103 +44,223 @@ footer{text-align:center;padding:25px;color:#64748b}
 </nav>
 
 <main>
+
 <section id="home">
 <h2>مرحباً بك في EduWorld</h2>
-<p>رحلتك التعليمية تبدأ من هنا. تعلم، اكتشف، وتقدم.</p>
+<p>رحلتك التعليمية تبدأ من هنا. تعلم واكتشف وتقدم.</p>
 <div class="cards">
 <div class="card">📚 الكتب<strong id="bookCount">0</strong></div>
 <div class="card">🎓 المراحل<strong>4</strong></div>
-<div class="card">📝 الدروس<strong>0</strong></div>
-<div class="card">👨‍🎓 الطلاب<strong>0</strong></div>
+<div class="card">📝 الدروس<strong>قريباً</strong></div>
+<div class="card">👨‍🎓 الطلاب<strong>قريباً</strong></div>
 </div>
 </section>
 
 <section id="stages" hidden>
 <h2>المراحل الدراسية</h2>
 <div class="cards">
-<div class="card">المرحلة الابتدائية</div>
-<div class="card">المرحلة الإعدادية</div>
-<div class="card">المرحلة الثانوية</div>
-<div class="card">البكالوريا المصرية</div>
+<div class="card">📘 المرحلة الابتدائية</div>
+<div class="card">📗 المرحلة الإعدادية</div>
+<div class="card">📙 المرحلة الثانوية</div>
+<div class="card">🎓 البكالوريا المصرية</div>
 </div>
-<p class="small">سيتم إضافة الصفوف والمسارات والمواد لاحقاً.</p>
+<p class="small">سنضيف الصفوف والمواد والمسارات في المرحلة القادمة.</p>
 </section>
 
-<section id="login">
-  <h2>تسجيل دخول المالك</h2>
-
-  <label>البريد الإلكتروني</label>
-  <input id="loginEmail" type="email" placeholder="البريد الإلكتروني">
-
-  <label>كلمة المرور</label>
-  <input id="loginPassword" type="password" placeholder="كلمة المرور">
-
-  <button onclick="loginOwner()">تسجيل الدخول</button>
-  <p id="loginMessage"></p>
-</section>
-
-<section id="admin" hidden>
-
+<section id="books" hidden>
 <h2>المكتبة التعليمية</h2>
-<div id="bookList">لم تتم إضافة كتب بعد.</div>
+<p>نعمل على تجهيز المكتبة التعليمية.</p>
+<p class="small">سيتم إتاحة الكتب للطلاب بعد إعداد صلاحيات القراءة.</p>
+</section>
+
+<section id="login" hidden>
+<h2>دخول مالك المنصة</h2>
+<label>البريد الإلكتروني</label>
+<input id="loginEmail" type="email" placeholder="البريد الإلكتروني">
+<label>كلمة المرور</label>
+<input id="loginPassword" type="password" placeholder="كلمة المرور">
+<button onclick="loginOwner()">تسجيل الدخول</button>
+<p id="loginMessage" class="message"></p>
 </section>
 
 <section id="admin" hidden>
 <h2>لوحة إدارة EduWorld</h2>
-<p>إضافة بيانات الكتب إلى قائمة المعاينة.</p>
+<p>مرحباً بك في لوحة إدارة المنصة.</p>
+
+<h3>إضافة كتاب</h3>
 <label>اسم الكتاب</label>
 <input id="bookName" placeholder="مثال: كتاب العلوم">
+
 <label>المرحلة الدراسية</label>
-<select id="stage">
+<select id="bookStage">
 <option>ابتدائي</option>
 <option>إعدادي</option>
 <option>ثانوي</option>
 <option>بكالوريا</option>
 </select>
+
 <label>المادة</label>
-<input id="subject" placeholder="مثال: العلوم">
-<button onclick="addBook()">إضافة الكتاب</button>
-<p class="small">هذه معاينة مؤقتة فقط؛ البيانات لا تُحفظ بعد إغلاق الصفحة.</p>
+<input id="bookSubject" placeholder="مثال: العلوم">
+
+<button onclick="addBook()">حفظ الكتاب</button>
+<p id="adminMessage" class="message"></p>
+
+<h3>الكتب المسجلة</h3>
+<div id="bookList">لا توجد كتب مسجلة بعد.</div>
+
+<button onclick="logoutOwner()">تسجيل الخروج</button>
 </section>
+
 </main>
 
 <footer>EduWorld © 2026 — عالم من المعرفة</footer>
 
 <script>
-let books=[];
+window.eduOwnerAuthenticated = false;
+
 function show(id){
-document.querySelectorAll('main section').forEach(s=>s.hidden=true);
-document.getElementById(id).hidden=false;
-}
-function addBook(){
-let name=document.getElementById('bookName').value.trim();
-let stage=document.getElementById('stage').value;
-let subject=document.getElementById('subject').value.trim();
-if(!name||!subject){alert('اكتب اسم الكتاب والمادة أولاً');return;}
-books.push({name,stage,subject});
-document.getElementById('bookList').innerHTML=books.map(b=>
-'<div class="item"><b>'+escapeText(b.name)+'</b><br>'+escapeText(b.stage)+' — '+escapeText(b.subject)+'</div>'
-).join('');
-document.getElementById('bookCount').textContent=books.length;
-document.getElementById('bookName').value='';
-document.getElementById('subject').value='';
-alert('تمت الإضافة إلى المعاينة');
-}
-function escapeText(s){
-return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  if(id === "admin" && !window.eduOwnerAuthenticated){
+    document.querySelectorAll("main section").forEach(s=>s.hidden=true);
+    document.getElementById("login").hidden=false;
+    return;
+  }
+  document.querySelectorAll("main section").forEach(s=>s.hidden=true);
+  document.getElementById(id).hidden=false;
 }
 </script>
 
-
 <script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
-  import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-  import { getFirestore } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
 
-  console.log("EduWorld Firebase connected");
-</scri
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
 
-  
+import {
+  getFirestore,
+  collection,
+  addDoc,
+  getDocs,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBkz8f921DspFYj8eOVCgqDwovqy1d8oJI",
+  authDomain: "eduworld-fbc28.firebaseapp.com",
+  projectId: "eduworld-fbc28",
+  storageBucket: "eduworld-fbc28.firebasestorage.app",
+  messagingSenderId: "437368019184",
+  appId: "1:437368019184:web:a9667754d58cf5d55f4a35"
+};
+
+const OWNER_UID = "ضع_UID_المالك_هنا";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+window.eduWorldFirebase = {app,auth,db};
+
+window.loginOwner = async function(){
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+  const message = document.getElementById("loginMessage");
+
+  message.textContent = "جارٍ تسجيل الدخول...";
+
+  try {
+    await signInWithEmailAndPassword(auth,email,password);
+  } catch(error) {
+    message.textContent = "تعذر تسجيل الدخول. تحقق من البريد وكلمة المرور.";
+  }
+};
+
+onAuthStateChanged(auth,async function(user){
+  const login = document.getElementById("login");
+  const admin = document.getElementById("admin");
+
+  if(user && user.uid === OWNER_UID){
+    window.eduOwnerAuthenticated = true;
+    login.hidden = true;
+    admin.hidden = false;
+    await loadBooks();
+  } else {
+    window.eduOwnerAuthenticated = false;
+    admin.hidden = true;
+    login.hidden = true;
+    if(user) await signOut(auth);
+  }
+});
+
+async function loadBooks(){
+  const list = document.getElementById("bookList");
+  list.textContent = "جارٍ تحميل الكتب...";
+
+  try {
+    const snapshot = await getDocs(collection(db,"books"));
+    list.replaceChildren();
+
+    snapshot.forEach(function(doc){
+      const book = doc.data();
+      const item = document.createElement("div");
+      item.className = "item";
+      item.textContent = book.name + " — " + book.stage + " — " + book.subject;
+      list.appendChild(item);
+    });
+
+    if(snapshot.empty) list.textContent = "لا توجد كتب مسجلة بعد.";
+    document.getElementById("bookCount").textContent = snapshot.size;
+  } catch(error) {
+    list.textContent = "تعذر تحميل الكتب. تحقق من صلاحيات قاعدة البيانات.";
+  }
+}
+
+window.addBook = async function(){
+  if(!auth.currentUser || auth.currentUser.uid !== OWNER_UID){
+    alert("يجب تسجيل الدخول بحساب المالك.");
+    return;
+  }
+
+  const name = document.getElementById("bookName").value.trim();
+  const stage = document.getElementById("bookStage").value;
+  const subject = document.getElementById("bookSubject").value.trim();
+  const message = document.getElementById("adminMessage");
+
+  if(!name || !subject){
+    message.textContent = "اكتب اسم الكتاب والمادة أولاً.";
+    return;
+  }
+
+  message.textContent = "جارٍ حفظ الكتاب...";
+
+  try {
+    await addDoc(collection(db,"books"),{
+      name,
+      stage,
+      subject,
+      createdAt: serverTimestamp()
+    });
+
+    document.getElementById("bookName").value = "";
+    document.getElementById("bookSubject").value = "";
+    message.textContent = "تم حفظ الكتاب بنجاح.";
+    await loadBooks();
+  } catch(error) {
+    message.textContent = "تعذر الحفظ. تحقق من اتصال قاعدة البيانات.";
+  }
+};
+
+window.logoutOwner = async function(){
+  await signOut(auth);
+  window.eduOwnerAuthenticated = false;
+  show("home");
+};
+
+console.log("EduWorld Firebase initialized");
+</script>
 
 </body>
 </html>

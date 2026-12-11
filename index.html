@@ -7,91 +7,111 @@
 <title>EduWorld | عالم التعليم</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#17243b}
-header{background:#102e59;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:27px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:8px}
-.hero{padding:65px 7%;background:linear-gradient(120deg,#12396c,#2678b8);color:white}
-.hero h1{font-size:36px;margin:0 0 15px}
-.hero p{font-size:18px;line-height:1.8}
-.btn{display:inline-block;padding:12px 22px;background:#ffca55;color:#17365e;border:0;border-radius:9px;font-weight:bold;text-decoration:none;cursor:pointer}
-main{padding:35px 6%}
-h2{color:#153b6b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:white;padding:22px;border-radius:15px;box-shadow:0 4px 18px #152d5012}
-.card h3{color:#174b83}
-.card p{line-height:1.7;color:#53647a}
-.admin{margin-top:35px;background:#e7f0fa;padding:25px;border-radius:15px}
-input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #cbd5e1;border-radius:8px;background:white}
-footer{text-align:center;padding:25px;background:#102e59;color:white}
-.small{font-size:13px;color:#64748b}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fc;color:#17233c}
+header{background:#173c75;color:white;padding:22px 16px}
+header h1{margin:0 0 8px}
+header p{margin:0;color:#dce8ff}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:white}
+button{border:0;border-radius:9px;padding:12px 16px;background:#2459a6;color:white;font-size:15px;cursor:pointer}
+button:hover{opacity:.9}
+main{max-width:950px;margin:auto;padding:18px}
+section{background:white;padding:18px;border-radius:14px;margin-bottom:16px;box-shadow:0 3px 12px #142b5010}
+h2{color:#194681}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.card{background:#eaf1fc;padding:18px;border-radius:12px}
+.card strong{display:block;font-size:27px;color:#194681;margin-top:8px}
+input,select{width:100%;padding:12px;border:1px solid #ccd6e6;border-radius:9px;margin:7px 0 14px;font-size:16px}
+label{font-weight:bold}
+.item{padding:12px;border-bottom:1px solid #eee}
+.small{color:#64748b;font-size:13px}
+footer{text-align:center;padding:25px;color:#64748b}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">🌍 EduWorld</div>
-<nav>
-<a href="#home">الرئيسية</a>
-<a href="#subjects">المواد</a>
-<a href="#admin">الإدارة</a>
-</nav>
+<h1>🎓 EduWorld</h1>
+<p>منصتك التعليمية الشاملة لجميع الطلاب</p>
 </header>
 
-<section class="hero" id="home">
-<h1>مرحباً بك في عالم EduWorld</h1>
-<p>منصة تعليمية تجمع المناهج والدروس والاختبارات في مكان واحد، من المرحلة الابتدائية حتى الثانوية.</p>
-<a class="btn" href="#subjects">اكتشف المواد</a>
-</section>
+<nav>
+<button onclick="show('home')">الرئيسية</button>
+<button onclick="show('stages')">المراحل الدراسية</button>
+<button onclick="show('books')">المكتبة</button>
+<button onclick="show('admin')">لوحة الإدارة</button>
+</nav>
 
 <main>
-<h2 id="subjects">الأقسام التعليمية</h2>
-<div class="grid">
-<div class="card"><h3>📚 المرحلة الابتدائية</h3><p>دروس ومناهج وتدريبات للصفوف الابتدائية.</p></div>
-<div class="card"><h3>🎓 المرحلة الإعدادية</h3><p>شرح المواد ومراجعات واختبارات.</p></div>
-<div class="card"><h3>🏆 المرحلة الثانوية</h3><p>محتوى تعليمي ومراجعات للمرحلة الثانوية.</p></div>
-<div class="card"><h3>🧠 البكالوريا المصرية</h3><p>مسارات ومواد البكالوريا المصرية.</p></div>
-<div class="card"><h3>💻 البرمجة</h3><p>تعلم البرمجة والتقنية خطوة بخطوة.</p></div>
-<div class="card"><h3>🌐 اللغات</h3><p>تعلم اللغات وممارسة المهارات.</p></div>
+<section id="home">
+<h2>مرحباً بك في EduWorld</h2>
+<p>رحلتك التعليمية تبدأ من هنا. تعلم، اكتشف، وتقدم.</p>
+<div class="cards">
+<div class="card">📚 الكتب<strong id="bookCount">0</strong></div>
+<div class="card">🎓 المراحل<strong>4</strong></div>
+<div class="card">📝 الدروس<strong>0</strong></div>
+<div class="card">👨‍🎓 الطلاب<strong>0</strong></div>
 </div>
+</section>
 
-<section class="admin" id="admin">
+<section id="stages" hidden>
+<h2>المراحل الدراسية</h2>
+<div class="cards">
+<div class="card">المرحلة الابتدائية</div>
+<div class="card">المرحلة الإعدادية</div>
+<div class="card">المرحلة الثانوية</div>
+<div class="card">البكالوريا المصرية</div>
+</div>
+<p class="small">سيتم إضافة الصفوف والمسارات والمواد لاحقاً.</p>
+</section>
+
+<section id="books" hidden>
+<h2>المكتبة التعليمية</h2>
+<div id="bookList">لم تتم إضافة كتب بعد.</div>
+</section>
+
+<section id="admin" hidden>
 <h2>لوحة إدارة EduWorld</h2>
-<p>هذه واجهة أولية لتجهيز إدارة الكتب والمناهج.</p>
+<p>إضافة بيانات الكتب إلى قائمة المعاينة.</p>
 <label>اسم الكتاب</label>
-<input id="book" placeholder="اكتب اسم الكتاب">
+<input id="bookName" placeholder="مثال: كتاب العلوم">
 <label>المرحلة الدراسية</label>
-<select id="grade">
-<option>المرحلة الابتدائية</option>
-<option>المرحلة الإعدادية</option>
-<option>المرحلة الثانوية</option>
-<option>البكالوريا المصرية</option>
+<select id="stage">
+<option>ابتدائي</option>
+<option>إعدادي</option>
+<option>ثانوي</option>
+<option>بكالوريا</option>
 </select>
 <label>المادة</label>
-<input id="subject" placeholder="مثال: اللغة العربية">
-<button class="btn" onclick="addBook()">إضافة إلى قائمة المعاينة</button>
-<h3>قائمة الكتب في هذه المعاينة</h3>
-<div id="books">لم تتم إضافة كتب بعد.</div>
-<p class="small">هذه قائمة تجريبية داخل الصفحة فقط. لم يتم حفظ الكتب على خادم أو رفع ملفات بعد.</p>
+<input id="subject" placeholder="مثال: العلوم">
+<button onclick="addBook()">إضافة الكتاب</button>
+<p class="small">هذه معاينة مؤقتة فقط؛ البيانات لا تُحفظ بعد إغلاق الصفحة.</p>
 </section>
 </main>
 
-<footer>EduWorld © 2026 - عالم التعليم</footer>
+<footer>EduWorld © 2026 — عالم من المعرفة</footer>
 
 <script>
+let books=[];
+function show(id){
+document.querySelectorAll('main section').forEach(s=>s.hidden=true);
+document.getElementById(id).hidden=false;
+}
 function addBook(){
- const name=document.getElementById('book').value.trim();
- const grade=document.getElementById('grade').value;
- const subject=document.getElementById('subject').value.trim();
- if(!name||!subject){alert('اكتب اسم الكتاب والمادة أولاً');return;}
- const item=document.createElement('p');
- item.textContent='📘 '+name+' — '+grade+' — '+subject;
- const list=document.getElementById('books');
- if(list.textContent.includes('لم تتم'))list.textContent='';
- list.appendChild(item);
- document.getElementById('book').value='';
- document.getElementById('subject').value='';
+let name=document.getElementById('bookName').value.trim();
+let stage=document.getElementById('stage').value;
+let subject=document.getElementById('subject').value.trim();
+if(!name||!subject){alert('اكتب اسم الكتاب والمادة أولاً');return;}
+books.push({name,stage,subject});
+document.getElementById('bookList').innerHTML=books.map(b=>
+'<div class="item"><b>'+escapeText(b.name)+'</b><br>'+escapeText(b.stage)+' — '+escapeText(b.subject)+'</div>'
+).join('');
+document.getElementById('bookCount').textContent=books.length;
+document.getElementById('bookName').value='';
+document.getElementById('subject').value='';
+alert('تمت الإضافة إلى المعاينة');
+}
+function escapeText(s){
+return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 </script>
 </body>
 </html>
-   

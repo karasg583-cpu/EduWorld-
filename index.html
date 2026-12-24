@@ -59,7 +59,7 @@ a{color:inherit;text-decoration:none}
 .cta{background:linear-gradient(120deg,#eaf0ff,#f4edff);border:1px solid #e4e8ff;border-radius:25px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
 .cta h3{margin:0;color:var(--navy);font-size:23px}.cta p{margin:5px 0 0;color:var(--muted)}
 .footer{background:var(--navy);color:#d7def0;padding:30px clamp(20px,5vw,65px);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}
-/* student immersive */
+/* student */
 .student-shell{background:linear-gradient(135deg,#f1f4ff,#fbf7ff 55%,#effbfb);min-height:calc(100vh - 76px);padding:30px clamp(15px,4vw,55px) 55px}
 .student-wrap{max-width:1200px;margin:auto}
 .welcome{background:linear-gradient(115deg,#4059d5,#7854d7 62%,#b45bba);border-radius:27px;padding:29px 32px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;position:relative}
@@ -77,7 +77,7 @@ a{color:inherit;text-decoration:none}
 .progress{height:7px;background:#edf0f7;border-radius:20px;overflow:hidden;margin-top:7px}.progress span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
 .quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
 .quick{border:1px solid var(--line);border-radius:16px;padding:15px;text-align:right;background:#fff}.quick b{display:block;font-size:13px;margin-top:6px}.quick span{font-size:22px}
-/* owner dashboard */
+/* owner */
 .owner-layout{display:grid;grid-template-columns:255px 1fr;min-height:calc(100vh - 76px);background:#f4f6fb}
 .sidebar{background:#111d40;color:#dce4fa;padding:23px 15px;min-height:100%;position:relative}
 .owner-brand{display:flex;gap:10px;align-items:center;padding:0 9px 23px;border-bottom:1px solid #ffffff19;margin-bottom:17px;color:#fff;font-weight:900}
@@ -104,6 +104,7 @@ a{color:inherit;text-decoration:none}
 .tag{display:inline-block;padding:4px 9px;border-radius:20px;font-size:10px;background:#edf8f4;color:#16835e}
 .notice{padding:14px;border-radius:14px;background:#fff8e9;border:1px solid #ffedc9;color:#805619;font-size:12px;margin-bottom:15px}
 .table{width:100%;border-collapse:collapse;font-size:12px}.table th,.table td{text-align:right;padding:12px 9px;border-bottom:1px solid #edf0f5}.table th{color:var(--muted);font-weight:700}
+.field{display:block;width:100%;border:1px solid #e3e8f2;border-radius:12px;padding:11px;margin:7px 0 14px;font:inherit;font-size:13px;background:#fff}
 .mobile-menu{display:none}
 @media(max-width:900px){
  .navlinks{display:none}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:270px}.feature-grid{grid-template-columns:repeat(2,1fr)}
@@ -164,65 +165,95 @@ a{color:inherit;text-decoration:none}
   <section class="section" id="journey">
     <div class="cta"><div><h3>مستعد تبدأ رحلتك؟</h3><p>اكتشف تجربة الطالب في النموذج الأولي للمنصة.</p></div><button class="btn btn-primary" onclick="showView('student')">الدخول إلى عالم الطالب ←</button></div>
   </section>
-  <footer class="footer" id="about"><strong>✦ EduWorld</strong><span>منصة تعليمية عربية قيد التطوير — نموذج تجريبي للتصميم</span><span>© EduWorld</span></footer>
-</main>
-
-<section id="studentView" class="view student-shell">
+  <footer class="footer" id="about"><strong>✦ EduWorld</strong><span>منصة تعليمية قيد التطوير</span><span>© EduWorld</span></footer>
+</main><section id="studentView" class="view student-shell">
  <div class="student-wrap">
-  <div class="welcome"><div><span class="eyebrow">مساحتك التعليمية</span><h1>أهلاً بك في عالمك، يا بطل! 👋</h1><p>كل خطوة صغيرة تقرّبك من هدفك. هيا نكمل رحلتنا اليوم.</p></div><button class="btn btn-white" onclick="showView('public')">العودة للرئيسية</button></div>
+  <div class="welcome">
+   <div>
+    <span class="eyebrow">مساحتك التعليمية</span>
+    <h1>أهلاً بك في عالمك، يا بطل! 👋</h1>
+    <p>كل خطوة صغيرة تقرّبك من هدفك. هيا نكمل رحلتنا اليوم.</p>
+   </div>
+   <button class="btn btn-white" onclick="showView('public')">العودة للرئيسية</button>
+  </div>
+
   <div class="student-stats">
-   <div class="stat"><small>الدروس المكتملة</small><strong>12</strong><span class="tag">+3 هذا الأسبوع</span></div>
+   <div class="stat"><small>الدروس المكتملة</small><strong>12</strong><span class="tag">مثال توضيحي</span></div>
    <div class="stat"><small>ساعات التعلم</small><strong>8.5</strong><small>ساعة هذا الشهر</small></div>
    <div class="stat"><small>إنجازاتك</small><strong>6 🏅</strong><small>واصل التقدم</small></div>
    <div class="stat"><small>تقدم خطتك</small><strong>68%</strong><div class="progress"><span style="width:68%"></span></div></div>
   </div>
+
   <div class="student-columns">
-   <div class="panel"><div class="panel-title"><h3>تابع التعلم من حيث توقفت</h3><span class="tag">خطتك اليوم</span></div>
-    <div class="lesson"><div class="lesson-icon ic-blue">📐</div><div class="lesson-info"><strong>الرياضيات — المعادلات</strong><small>الصف الثاني الإعدادي • الدرس الثالث</small><div class="progress"><span style="width:72%"></span></div></div><button class="btn btn-soft" onclick="demoNotice()">متابعة</button></div>
-    <div class="lesson"><div class="lesson-icon ic-green">🧪</div><div class="lesson-info"><strong>العلوم — الطاقة</strong><small>مراجعة الدرس السابق</small><div class="progress"><span style="width:45%"></span></div></div><button class="btn btn-soft" onclick="demoNotice()">متابعة</button></div>
-    <div class="lesson"><div class="lesson-icon ic-pink">📖</div><div class="lesson-info"><strong>اللغة العربية — القراءة</strong><small>درس جديد • 15 دقيقة</small><div class="progress"><span style="width:10%"></span></div></div><button class="btn btn-soft" onclick="demoNotice()">ابدأ</button></div>
+   <div class="panel">
+    <div class="panel-title"><h3>تابع التعلم من حيث توقفت</h3><span class="tag">خطتك اليوم</span></div>
+    <div class="lesson">
+     <div class="lesson-icon ic-blue">📐</div>
+     <div class="lesson-info"><strong>الرياضيات — المعادلات</strong><small>الصف الثاني الإعدادي • الدرس الثالث</small><div class="progress"><span style="width:72%"></span></div></div>
+     <button class="btn btn-soft" onclick="demoNotice()">متابعة</button>
+    </div>
+    <div class="lesson">
+     <div class="lesson-icon ic-green">🧪</div>
+     <div class="lesson-info"><strong>العلوم — الطاقة</strong><small>مراجعة الدرس السابق</small><div class="progress"><span style="width:45%"></span></div></div>
+     <button class="btn btn-soft" onclick="demoNotice()">متابعة</button>
+    </div>
+    <div class="lesson">
+     <div class="lesson-icon ic-pink">📖</div>
+     <div class="lesson-info"><strong>اللغة العربية — القراءة</strong><small>درس جديد • 15 دقيقة</small><div class="progress"><span style="width:10%"></span></div></div>
+     <button class="btn btn-soft" onclick="demoNotice()">ابدأ</button>
+    </div>
    </div>
-   <div class="panel"><div class="panel-title"><h3>اختصارات عالمك</h3></div><div class="quick-grid">
-    <button class="quick" onclick="demoNotice()"><span>📚</span><b>المكتبة</b></button>
-    <button class="quick" onclick="demoNotice()"><span>🤖</span><b>اسأل المساعد</b></button>
-    <button class="quick" onclick="demoNotice()"><span>📝</span><b>الاختبارات</b></button>
-    <button class="quick" onclick="document.getElementById('study-planner').scrollIntoView({behavior:'smooth'})"><span>🧠</span><b>خطط المذاكرة</b></button>
-    <button class="quick" onclick="demoNotice()"><span>💻</span><b>أكاديمية البرمجة</b></button>
-    <button class="quick" onclick="document.getElementById('private-notebook').scrollIntoView({behavior:'smooth'})"><span>📔</span><b>المفكرة الخاصة</b></button>
-   </div></div>
+
+   <div class="panel">
+    <div class="panel-title"><h3>اختصارات عالمك</h3></div>
+    <div class="quick-grid">
+     <button class="quick" onclick="demoNotice()"><span>📚</span><b>المكتبة</b></button>
+     <button class="quick" onclick="demoNotice()"><span>🤖</span><b>اسأل المساعد</b></button>
+     <button class="quick" onclick="demoNotice()"><span>📝</span><b>الاختبارات</b></button>
+     <button class="quick" onclick="document.getElementById('study-planner').scrollIntoView({behavior:'smooth'})"><span>🧠</span><b>خطط المذاكرة</b></button>
+     <button class="quick" onclick="demoNotice()"><span>💻</span><b>أكاديمية البرمجة</b></button>
+     <button class="quick" onclick="document.getElementById('private-notebook').scrollIntoView({behavior:'smooth'})"><span>📔</span><b>المفكرة الخاصة</b></button>
+    </div>
+   </div>
   </div>
+
   <div class="student-columns" style="margin-top:18px" id="study-planner">
    <div class="panel">
     <div class="panel-title"><h3>🗓️ خطة المذاكرة</h3><span class="tag">خطتك الشخصية</span></div>
-    <p style="margin:-8px 0 14px;color:var(--muted);font-size:12px">أضف مهامك وحدد ما أنجزته. ستُحفظ تغييراتك على هذا الجهاز.</p>
+    <p style="margin:-8px 0 14px;color:var(--muted);font-size:12px">أضف مهامك وحدد ما أنجزته.</p>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
-     <input id="newTaskTitle" type="text" placeholder="مثال: مراجعة درس الكسور" style="flex:1;min-width:150px;border:1px solid #e3e8f2;border-radius:12px;padding:10px;font:inherit;font-size:13px">
-     <select id="newTaskDay" style="border:1px solid #e3e8f2;border-radius:12px;padding:9px;font:inherit;font-size:12px;background:#fff">
-      <option value="الأحد">الأحد</option><option value="الاثنين">الاثنين</option><option value="الثلاثاء">الثلاثاء</option><option value="الأربعاء">الأربعاء</option><option value="الخميس">الخميس</option><option value="الجمعة">الجمعة</option><option value="السبت">السبت</option>
+     <input id="newTaskTitle" type="text" placeholder="اكتب مهمة المذاكرة" class="field" style="flex:1;min-width:150px;margin:0">
+     <select id="newTaskDay" class="field" style="width:auto;margin:0">
+      <option value="الأحد">الأحد</option>
+      <option value="الاثنين">الاثنين</option>
+      <option value="الثلاثاء">الثلاثاء</option>
+      <option value="الأربعاء">الأربعاء</option>
+      <option value="الخميس">الخميس</option>
+      <option value="الجمعة">الجمعة</option>
+      <option value="السبت">السبت</option>
      </select>
      <button class="btn btn-primary" onclick="addStudyTask()">إضافة مهمة</button>
     </div>
     <div id="studyTaskList"></div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:15px"><span style="font-size:12px;color:var(--muted)">إنجاز الخطة</span><strong id="studyProgressLabel" style="color:var(--blue)">0%</strong></div>
+    <div style="display:flex;justify-content:space-between;margin-top:15px">
+     <span style="font-size:12px;color:var(--muted)">إنجاز الخطة</span>
+     <strong id="studyProgressLabel">0%</strong>
+    </div>
     <div class="progress"><span id="studyProgressBar" style="width:0%"></span></div>
-    <p id="studyPlanEmpty" style="display:none;color:var(--muted);font-size:12px;text-align:center;padding:15px">لا توجد مهام بعد. أضف أول مهمة لمذاكرتك.</p>
    </div>
+
    <div class="panel" id="private-notebook">
     <div class="panel-title"><h3>📔 مفكرتي الخاصة</h3><span class="tag">مساحة شخصية</span></div>
-    <p style="margin:-8px 0 12px;color:var(--muted);font-size:12px">اكتب ملاحظاتك وأفكارك وتذكيراتك الدراسية. يمكنك الرجوع إليها من نفس الجهاز والمتصفح.</p>
-    <label for="notebookText" style="display:block;font-size:12px;font-weight:700;margin-bottom:7px">ملاحظاتي</label>
-    <textarea id="notebookText" rows="7" placeholder="اكتب ملاحظتك هنا..." style="width:100%;resize:vertical;border:1px solid #e3e8f2;border-radius:13px;padding:12px;font:inherit;font-size:13px;outline-color:var(--blue)"></textarea>
-    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:11px">
-     <button class="btn btn-primary" onclick="saveNotebook()">حفظ المفكرة</button>
-     <button class="btn btn-outline" onclick="clearNotebook()">مسح النص</button>
-    </div>
-    <p style="font-size:11px;color:var(--muted);margin:11px 0 0">الحفظ في هذه النسخة محلي على هذا الجهاز والمتصفح فقط. المزامنة الآمنة بين الأجهزة ستُضاف عند ربط حساب الطالب بقاعدة بيانات المنصة.</p>
+    <p style="font-size:12px;color:var(--muted)">اكتب ملاحظاتك الدراسية. في هذه النسخة تُحفظ على الجهاز الحالي فقط.</p>
+    <textarea id="notebookText" rows="8" placeholder="اكتب ملاحظاتك هنا..." class="field" style="resize:vertical"></textarea>
+    <button class="btn btn-primary" onclick="saveNotebook()">حفظ المفكرة</button>
+    <button class="btn btn-outline" onclick="clearNotebook()">مسح النص</button>
    </div>
   </div>
  </div>
 </section>
 
-
+<!-- تسجيل دخول المالك -->
 <section id="ownerLoginView" class="view">
  <div class="section" style="max-width:620px">
   <div class="panel">
@@ -234,23 +265,31 @@ a{color:inherit;text-decoration:none}
    <input id="ownerPassword" class="field" type="password" autocomplete="current-password" placeholder="كلمة المرور">
    <button id="ownerLoginButton" class="btn btn-primary" onclick="loginEduOwner()">تسجيل الدخول</button>
    <p id="ownerLoginMessage" role="status" aria-live="polite" style="color:var(--muted)"></p>
-   <div class="notice">لا تشارك كلمة المرور مع أي شخص. لوحة المالك تتطلب حساب Firebase المصرح به.</div>
+   <div class="notice">لا تشارك كلمة المرور مع أي شخص.</div>
   </div>
  </div>
 </section>
 
+<!-- لوحة المالك -->
 <section id="ownerView" class="view">
  <div class="owner-layout">
+
   <aside class="sidebar" id="sidebar">
-   <div class="owner-brand"><span class="brand-mark">✦</span><span>EduWorld <small style="display:block;color:#9eacd0;font-size:10px;font-weight:400">OWNER CONTROL</small></span></div>
+   <div class="owner-brand">
+    <span class="brand-mark">✦</span>
+    <span>EduWorld<small style="display:block;color:#9eacd0;font-size:10px;font-weight:400">OWNER CONTROL</small></span>
+   </div>
+
    <div class="side-label">الرئيسية</div>
    <button class="side-btn active" data-target="overview"><span class="sym">▦</span>نظرة عامة</button>
+
    <div class="side-label">إدارة المنصة</div>
-   <button class="side-btn" data-target="students"><span class="sym">👥</span>الطلاب والتسجيل والقبول</button>
+   <button class="side-btn" data-target="students"><span class="sym">👥</span>الطلاب والتسجيل</button>
    <button class="side-btn" data-target="content"><span class="sym">📚</span>المناهج والمحتوى</button>
    <button class="side-btn" data-target="exams"><span class="sym">📝</span>الاختبارات والامتحانات</button>
-   <button class="side-btn" data-target="ai"><span class="sym">✨</span>إدارة الذكاء الاصطناعي</button>
+   <button class="side-btn" data-target="ai"><span class="sym">✨</span>الذكاء الاصطناعي</button>
    <button class="side-btn" data-target="competitions"><span class="sym">🏆</span>المسابقات والجوائز</button>
+
    <div class="side-label">المراكز الإدارية</div>
    <button class="side-btn" data-target="support"><span class="sym">🎧</span>الدعم والبلاغات</button>
    <button class="side-btn" data-target="notifications"><span class="sym">🔔</span>الإشعارات والإعلانات</button>
@@ -260,858 +299,688 @@ a{color:inherit;text-decoration:none}
    <button class="side-btn" data-target="security"><span class="sym">🛡️</span>الأمان والصلاحيات</button>
    <button class="side-btn" data-target="backup"><span class="sym">💾</span>النسخ الاحتياطي</button>
    <button class="side-btn" data-target="monitor"><span class="sym">📡</span>مراقبة الأداء</button>
-   <button class="side-btn" data-target="beta"><span class="sym">🧪</span>إدارة الإطلاق التجريبي</button>
-   <button class="side-btn" data-target="settings"><span class="sym">⚙️</span>إعدادات وهيكل المنصة</button>
-   <div style="padding:17px 8px 0"><button class="side-btn" onclick="showView('public')">↩ العودة للواجهة العامة</button></div>
+   <button class="side-btn" data-target="beta"><span class="sym">🧪</span>الإطلاق التجريبي</button>
+   <button class="side-btn" data-target="settings"><span class="sym">⚙️</span>الإعدادات والهيكل</button>
+
+   <div style="padding:17px 8px 0">
+    <button class="side-btn" onclick="logoutEduOwner()">🚪 تسجيل الخروج</button>
+   </div>
   </aside>
+
   <div class="owner-main">
-   <div class="owner-top"><div style="display:flex;gap:12px;align-items:center"><button class="btn btn-outline mobile-menu" onclick="document.getElementById('sidebar').classList.toggle('mobile-open')">☰</button><div><h1 id="ownerTitle">نظرة عامة</h1><p>مساحة إدارة EduWorld — نموذج واجهات تجريبي</p></div></div><span class="tag">وضع التصميم</span></div>
+   <div class="owner-top">
+    <div style="display:flex;gap:12px;align-items:center">
+     <button class="btn btn-outline mobile-menu" onclick="document.getElementById('sidebar').classList.toggle('mobile-open')">☰</button>
+     <div>
+      <h1 id="ownerTitle">نظرة عامة</h1>
+      <p>مساحة إدارة EduWorld</p>
+     </div>
+    </div>
+    <span class="tag">لوحة المالك</span>
+   </div>
+
+   <!-- overview -->
    <div class="owner-content active" id="page-overview">
-    <div class="notice">هذه بيانات توضيحية للتصميم فقط، وليست بيانات طلاب حقيقية أو إحصائيات فعلية.</div>
+    <div class="notice">الأرقام التالية أمثلة شكلية وليست إحصائيات حقيقية.</div>
     <div class="owner-kpis">
-     <div class="kpi"><span>إجمالي الطلاب التجريبي</span><strong>1,248</strong><small style="color:var(--green)">↗ مثال توضيحي</small></div>
-     <div class="kpi"><span>طلبات تسجيل جديدة</span><strong>36</strong><small style="color:var(--muted)">تحتاج مراجعة</small></div>
-     <div class="kpi"><span>بلاغات مفتوحة</span><strong>08</strong><small style="color:var(--orange)">مثال توضيحي</small></div>
-     <div class="kpi"><span>حالة الخدمات</span><strong style="color:var(--green)">مستقرة</strong><small style="color:var(--muted)">حالة شكلية</small></div>
+     <div class="kpi"><span>إجمالي الطلاب</span><strong>—</strong><small>بانتظار ربط البيانات</small></div>
+     <div class="kpi"><span>طلبات التسجيل</span><strong>—</strong><small>بانتظار ربط البيانات</small></div>
+     <div class="kpi"><span>البلاغات المفتوحة</span><strong>—</strong><small>بانتظار ربط البيانات</small></div>
+     <div class="kpi"><span>حالة الخدمات</span><strong style="font-size:17px">غير محددة</strong><small>لا يوجد فحص مباشر بعد</small></div>
     </div>
+
     <div class="owner-grid">
-     <div class="panel"><div class="panel-title"><h3>نظرة على نشاط التعلم</h3><span class="tag">بيانات افتراضية</span></div>
-      <div class="bar-row"><span>الرياضيات</span><div class="bar"><i style="width:82%"></i></div><b>82%</b></div>
-      <div class="bar-row"><span>العلوم</span><div class="bar"><i style="width:67%"></i></div><b>67%</b></div>
-      <div class="bar-row"><span>اللغة العربية</span><div class="bar"><i style="width:74%"></i></div><b>74%</b></div>
-      <div class="bar-row"><span>الإنجليزية</span><div class="bar"><i style="width:58%"></i></div><b>58%</b></div>
+     <div class="panel">
+      <div class="panel-title"><h3>مراكز الإدارة</h3></div>
+      <div class="admin-cards">
+       <button class="admin-card" onclick="openOwnerPage('students')"><span class="symbol">👥</span><h3>الطلاب</h3><p>إدارة ملفات الطلاب وحالاتهم</p></button>
+       <button class="admin-card" onclick="openOwnerPage('content')"><span class="symbol">📚</span><h3>المحتوى</h3><p>إدارة الكتب والمناهج</p></button>
+       <button class="admin-card" onclick="openOwnerPage('exams')"><span class="symbol">📝</span><h3>الاختبارات</h3><p>إدارة بنك الأسئلة</p></button>
+       <button class="admin-card" onclick="openOwnerPage('ai')"><span class="symbol">✨</span><h3>الذكاء الاصطناعي</h3><p>مراجعة المحتوى المقترح</p></button>
+       <button class="admin-card" onclick="openOwnerPage('reports')"><span class="symbol">📊</span><h3>التقارير</h3><p>تقارير المنصة</p></button>
+       <button class="admin-card" onclick="openOwnerPage('security')"><span class="symbol">🛡️</span><h3>الأمان</h3><p>إعدادات الوصول والحماية</p></button>
+      </div>
      </div>
-     <div class="panel"><div class="panel-title"><h3>آخر الأنشطة</h3></div>
-      <div class="activity"><i class="dot" style="background:var(--blue)"></i><span>طلب تسجيل جديد <small style="display:block;color:var(--muted)">منذ 12 دقيقة — مثال</small></span></div>
-      <div class="activity"><i class="dot" style="background:var(--orange)"></i><span>بلاغ يحتاج مراجعة <small style="display:block;color:var(--muted)">منذ ساعة — مثال</small></span></div>
-      <div class="activity"><i class="dot" style="background:var(--green)"></i><span>مسودة محتوى بانتظار الاعتماد <small style="display:block;color:var(--muted)">اليوم — مثال</small></span></div>
+     <div class="panel">
+      <div class="panel-title"><h3>حالة ربط البيانات</h3></div>
+      <div class="activity"><span class="dot" style="background:var(--orange)"></span><span>قاعدة بيانات الطلاب: لم تُجهز بعد.</span></div>
+      <div class="activity"><span class="dot" style="background:var(--orange)"></span><span>مكتبة الكتب: يمكن تحميل بياناتها من Firestore.</span></div>
+      <div class="activity"><span class="dot" style="background:var(--orange)"></span><span>رفع ملفات الكتب: يحتاج Firebase Storage.</span></div>
+      <div class="activity"><span class="dot" style="background:var(--orange)"></span><span>خدمات الذكاء الاصطناعي: لم تُربط بعد.</span></div>
      </div>
     </div>
-    <div style="margin-top:17px"><div class="panel-title"><h3>الوصول السريع للمراكز</h3></div><div class="admin-cards" id="quickAdmin"></div></div>
    </div>
-   <div class="owner-content" id="page-students"><div class="notice">إدارة التسجيل والقبول: لا يتم تفعيل الحساب إلا بعد التحقق من البريد واستكمال البيانات ومراجعة الطلب وفق سياسة القبول.</div><div class="panel"><div class="panel-title"><h3>طلبات التسجيل</h3><span class="tag">بيانات توضيحية</span></div><div class="table-wrap"><table class="table"><thead><tr><th>رقم الطلب</th><th>المرحلة</th><th>حالة البريد</th><th>حالة الطلب</th><th>الإجراء</th></tr></thead><tbody><tr><td>EW-1024</td><td>الثاني الإعدادي</td><td>تم التحقق</td><td>بانتظار المراجعة</td><td><button class="btn btn-soft" onclick="demoNotice()">مراجعة</button></td></tr><tr><td>EW-1025</td><td>الأول الثانوي</td><td>غير متحقق</td><td>بيانات غير مكتملة</td><td><button class="btn btn-soft" onclick="demoNotice()">عرض</button></td></tr><tr><td>EW-1026</td><td>السادس الابتدائي</td><td>تم التحقق</td><td>مكتمل</td><td><button class="btn btn-soft" onclick="demoNotice()">مراجعة</button></td></tr></tbody></table></div></div></div>
+
+   <!-- students -->
+   <div class="owner-content" id="page-students">
+    <div class="panel">
+     <div class="panel-title"><h3>إدارة الطلاب</h3><span class="tag">قاعدة البيانات غير مربوطة بعد</span></div>
+     <div class="notice">سيظهر الطلاب هنا بعد بناء التسجيل وربط ملفات الطلاب بقاعدة البيانات وتأمين صلاحياتهم.</div>
+     <div id="eduStudentsList">لا توجد بيانات طلاب معروضة حالياً.</div>
+    </div>
+   </div>
+
+   <!-- content -->
    <div class="owner-content" id="page-content">
-<div class="panel" style="margin-top:18px">
- <h3>📚 الكتب المرتبطة بـ Firebase</h3>
- <label for="eduBookName">اسم الكتاب</label>
- <input id="eduBookName" class="field" placeholder="اسم الكتاب">
- <label for="eduBookStage">المرحلة الدراسية</label>
- <select id="eduBookStage" class="field">
-  <option>ابتدائي</option><option>إعدادي</option><option>ثانوي</option><option>بكالوريا</option>
- </select>
- <label for="eduBookSubject">المادة</label>
- <input id="eduBookSubject" class="field" placeholder="المادة">
- <button class="btn btn-primary" onclick="addEduFirebaseBook()">حفظ بيانات الكتاب</button>
- <p id="eduBookMessage" style="color:var(--muted)"></p>
- <div id="eduFirebaseBooks">سجّل الدخول لتحميل الكتب.</div>
- <button class="btn btn-outline" onclick="logoutEduOwner()">تسجيل الخروج</button>
- <p class="notice">يُحفظ وصف الكتاب في Firestore. رفع ملفات PDF يحتاج إعداد خدمة تخزين منفصلة.</p>
-</div>
-<div class="admin-cards"><div class="admin-card"><span class="symbol">📘</span><h3>إدارة الكتب والمناهج</h3><p>رفع وتنظيم المحتوى المرخص وربطه بالصفوف والمواد.</p></div><div class="admin-card"><span class="symbol">🧩</span><h3>الوحدات والدروس</h3><p>إدارة الدروس والوسائط والملخصات.</p></div><div class="admin-card"><span class="symbol">📝</span><h3>مراجعة المحتوى</h3><p>مسودات AI ومراجعة المالك قبل النشر.</p></div></div></div>
-   <div class="owner-content" id="page-exams"><div class="admin-cards"><div class="admin-card"><span class="symbol">✍️</span><h3>اختبارات الدروس</h3><p>اختبارات تلقائية وفق قواعد معتمدة.</p></div><div class="admin-card"><span class="symbol">📅</span><h3>الامتحانات الشهرية والفصلية</h3><p>مراجعة واعتماد المالك قبل النشر.</p></div><div class="admin-card"><span class="symbol">🗂️</span><h3>بنك الأسئلة</h3><p>تصنيف وإصدارات ومصادر الأسئلة.</p></div></div></div>
-   <div class="owner-content" id="page-ai"><div class="notice">Owner-Controlled AI: يقترح وينشئ المسودات، ولا ينشر محتوى جديداً دون الموافقة المطلوبة.</div><div class="admin-cards"><div class="admin-card"><span class="symbol">🤖</span><h3>إعدادات المساعد</h3><p>نطاق الإجابة والسياسات التعليمية.</p></div><div class="admin-card"><span class="symbol">🧠</span><h3>مراجعة مخرجات AI</h3><p>مراجعة الشروحات والملخصات والتدريبات.</p></div><div class="admin-card"><span class="symbol">📈</span><h3>جودة الإجابات</h3><p>عينات مراجعة ومتابعة الطلبات الفاشلة.</p></div></div></div>
-   <div class="owner-content" id="page-competitions"><div class="admin-cards"><div class="admin-card"><span class="symbol">🏆</span><h3>إنشاء مسابقة</h3><p>المادة والصف والموعد والشروط.</p></div><div class="admin-card"><span class="symbol">🥇</span><h3>النتائج والفائزون</h3><p>مراجعة النتائج واعتمادها.</p></div><div class="admin-card"><span class="symbol">🎖️</span><h3>الشهادات والجوائز</h3><p>إصدار شهادات وفق شروط معتمدة.</p></div></div></div>
-   <div class="owner-content" id="page-support"><div class="panel"><div class="panel-title"><h3>مركز الدعم والبلاغات</h3><span class="tag">نموذج واجهة</span></div><p style="color:var(--muted);font-size:13px">استقبال البلاغات التقنية والتعليمية، تصنيف الأولوية، متابعة الحالة والرد على الطالب. كل طالب يرى بلاغاته فقط.</p></div></div>
-   <div class="owner-content" id="page-notifications"><div class="admin-cards"><div class="admin-card"><span class="symbol">📣</span><h3>إعلانات الطلاب</h3><p>إنشاء وجدولة الإعلانات والفئات المستهدفة.</p></div><div class="admin-card"><span class="symbol">🔔</span><h3>إشعارات الطالب</h3><p>الدروس والاختبارات والإنجازات.</p></div><div class="admin-card"><span class="symbol">🛎️</span><h3>تنبيهات المالك</h3><p>التسجيلات والبلاغات وتحديثات النظام.</p></div></div></div>
-   <div class="owner-content" id="page-languages"><div class="panel"><h3>مركز اللغات والترجمة</h3><p style="color:var(--muted)">إدارة لغات الواجهة والمصطلحات والترجمات. لغة واجهة التطبيق مستقلة عن لغة المادة التعليمية، وترجمات AI تحتاج مراجعة قبل النشر.</p></div></div>
-   <div class="owner-content" id="page-design"><div class="panel"><h3>مركز التصميم والهوية البصرية</h3><p style="color:var(--muted)">إدارة الشعار والألوان والخطوط والشخصيات والقوالب والشهادات، مع الاحتفاظ بالإصدارات السابقة واعتماد التغييرات قبل النشر.</p></div></div>
-   <div class="owner-content" id="page-reports"><div class="panel"><h3>مركز التقارير والإحصائيات</h3><p style="color:var(--muted)">تقارير الطلاب والأداء والمناهج وAI والدعم، مع فلاتر زمنية وتصدير عند ربط النظام الفعلي. لا تعرض البيانات الافتراضية على أنها حقيقية.</p></div></div>
-   <div class="owner-content" id="page-security"><div class="admin-cards"><div class="admin-card"><span class="symbol">🔐</span><h3>الصلاحيات</h3><p>فصل صلاحيات المالك والطالب.</p></div><div class="admin-card"><span class="symbol">🧾</span><h3>سجل العمليات</h3><p>توثيق الإجراءات الإدارية المهمة.</p></div><div class="admin-card"><span class="symbol">🛡️</span><h3>حماية الحسابات</h3><p>التحقق وإدارة الجلسات ومحاولات الدخول.</p></div></div></div>
-   <div class="owner-content" id="page-backup"><div class="panel"><h3>مركز النسخ الاحتياطي والاستعادة</h3><p style="color:var(--muted)">متابعة نسخ قاعدة البيانات والملفات كلٌ على حدة، وسجل النسخ واختبارات الاستعادة. لا توجد عملية نسخ فعلية في هذا النموذج.</p></div></div>
-   <div class="owner-content" id="page-monitor"><div class="panel"><h3>مركز مراقبة أداء المنصة</h3><p style="color:var(--muted)">تصور لمراقبة تسجيل الدخول وقاعدة البيانات والمكتبة وAI وحفظ التقدم والأخطاء والانقطاعات. يحتاج ربطاً تقنياً قبل عرض بيانات حقيقية.</p></div></div>
-   <div class="owner-content" id="page-beta">
-    <div class="notice">خطة معتمدة تصميمياً: فتح التسجيل للجميع بعد اجتياز الحد الأدنى من اختبارات الأمان والجاهزية، ومدة التجربة أربعة أشهر.</div>
-    <div class="owner-kpis"><div class="kpi"><span>مدة التجربة</span><strong>4 أشهر</strong></div><div class="kpi"><span>طريقة التسجيل</span><strong style="font-size:18px">مفتوح للجميع</strong></div><div class="kpi"><span>تقارير المتابعة</span><strong>4</strong><small>تقرير شهري مخطط</small></div><div class="kpi"><span>قرار الإطلاق</span><strong style="font-size:17px">بعد التقييم</strong></div></div>
-    <div class="admin-cards"><div class="admin-card"><span class="symbol">📨</span><h3>الشكاوى والبلاغات</h3><p>تصنيف ومتابعة وإغلاق البلاغات بعد التحقق.</p></div><div class="admin-card"><span class="symbol">🧰</span><h3>متابعة الإصلاحات</h3><p>مفتوحة، قيد الإصلاح، تم الإصلاح، تم الاختبار.</p></div><div class="admin-card"><span class="symbol">📊</span><h3>مؤشرات التجربة</h3><p>الأداء والدخول والحفظ واستقرار الخدمات.</p></div><div class="admin-card"><span class="symbol">💡</span><h3>اقتراحات الطلاب</h3><p>جمع الأفكار وتحليلها وترتيب أولوياتها.</p></div><div class="admin-card"><span class="symbol">🗓️</span><h3>التقارير الشهرية</h3><p>تقرير منفصل عن كل شهر من أشهر التجربة.</p></div><div class="admin-card"><span class="symbol">🏁</span><h3>التقييم النهائي</h3><p>مراجعة معايير الأمان والجودة قبل الإطلاق العام.</p></div></div>
-   </div>
-   <div class="owner-content" id="page-settings"><div class="admin-cards"><div class="admin-card"><span class="symbol">🧭</span><h3>إدارة هيكل EduWorld</h3><p>الأقسام وترتيبها وسجل التغييرات.</p></div><div class="admin-card"><span class="symbol">👑</span><h3>مركز سيادة المالك</h3><p>القرارات والصلاحيات والاعتمادات.</p></div><div class="admin-card"><span class="symbol">⚙️</span><h3>إعدادات المنصة</h3><p>السنة الدراسية واللغة وسياسات الاستخدام.</p></div></div></div>
-  </div>
- </div>
-</section>
-</div>
-<div id="toast" style="position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#172957;color:#fff;padding:12px 18px;border-radius:13px;box-shadow:var(--shadow);z-index:50;font-size:13px;transition:.25s">هذه وظيفة تجريبية في نموذج التصميم، ولم يتم ربطها بالخدمات بعد.</div>
-<script>
-function showView(name){
- if(name==='owner' && !window.eduOwnerAuthenticated) name='ownerLogin';
- document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
- const el=document.getElementById(name+'View'); if(el) el.classList.add('active');
- window.scrollTo({top:0,behavior:'smooth'});
- document.getElementById('sidebar')?.classList.remove('mobile-open');
-}
-function demoNotice(){
- const t=document.getElementById('toast');t.style.opacity='1';t.style.transform='translate(-50%,0)';
- clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>{t.style.opacity='0';t.style.transform='translate(-50%,20px)'},2600);
-}
-const titles={overview:'نظرة عامة',students:'الطلاب والتسجيل والقبول',content:'إدارة المناهج والمحتوى',exams:'الاختبارات والامتحانات',ai:'إدارة الذكاء الاصطناعي',competitions:'المسابقات والجوائز',support:'خدمة الطلاب والدعم',notifications:'الإشعارات والإعلانات',languages:'اللغات والترجمة',design:'التصميم والهوية البصرية',reports:'التقارير والإحصائيات',security:'الأمان والصلاحيات',backup:'النسخ الاحتياطي والاستعادة',monitor:'مراقبة أداء المنصة',beta:'مركز إدارة الإطلاق التجريبي',settings:'إعدادات وهيكل المنصة'};
-document.querySelectorAll('.side-btn[data-target]').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('.side-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
- document.querySelectorAll('.owner-content').forEach(p=>p.classList.remove('active'));
- document.getElementById('page-'+btn.dataset.target)?.classList.add('active');
- document.getElementById('ownerTitle').textContent=titles[btn.dataset.target]||'لوحة المالك';
- document.getElementById('sidebar').classList.remove('mobile-open');
-}));
-const cards=[['👥','التسجيل والقبول','مراجعة طلبات الطلاب','students'],['📚','المحتوى التعليمي','الكتب والمناهج والدروس','content'],['📝','الاختبارات','الامتحانات وبنك الأسئلة','exams'],['✨','الذكاء الاصطناعي','المراجعة والاعتماد','ai'],['🏆','المسابقات','الجوائز والشهادات','competitions'],['🧪','الإطلاق التجريبي','متابعة الأشهر الأربعة','beta']];
-const holder=document.getElementById('quickAdmin');
-cards.forEach(c=>{const b=document.createElement('button');b.className='admin-card';b.innerHTML=`<span class="symbol">${c[0]}</span><h3>${c[1]}</h3><p>${c[2]}</p>`;b.onclick=()=>document.querySelector(`.side-btn[data-target="${c[3]}"]`).click();holder.appendChild(b)});
-
-const DEFAULT_STUDY_TASKS = [
- {id:1,title:'مراجعة المعادلات',day:'الأحد',done:true},
- {id:2,title:'فهم درس الطاقة',day:'الاثنين',done:false},
- {id:3,title:'قراءة وتلخيص',day:'الثلاثاء',done:false},
- {id:4,title:'مراجعة مفردات الإنجليزية',day:'الأربعاء',done:false}
-];
-let studyTasks = [];
-function showMessage(message){
- const t=document.getElementById('toast');t.textContent=message;t.style.opacity='1';t.style.transform='translate(-50%,0)';
- clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>{t.style.opacity='0';t.style.transform='translate(-50%,20px)';t.textContent='هذه وظيفة تجريبية في النموذج.'},2800);
-}
-function saveNotebook(){
- const text = document.getElementById('notebookText').value;
- try{
-  localStorage.setItem('eduworld_demo_notebook', text);
-  showMessage('تم حفظ المفكرة على هذا الجهاز.');
- }catch(e){ showMessage('تعذر الحفظ في هذا المتصفح.'); }
-}
-function clearNotebook(){
- document.getElementById('notebookText').value='';
- try{localStorage.removeItem('eduworld_demo_notebook');}catch(e){}
- showMessage('تم مسح المفكرة من هذا الجهاز.');
-}
-function persistStudyTasks(){
- try{localStorage.setItem('eduworld_demo_study_tasks', JSON.stringify(studyTasks));}
- catch(e){showMessage('تعذر حفظ الخطة في هذا المتصفح.');}
-}
-function renderStudyTasks(){
- const list=document.getElementById('studyTaskList');
- const empty=document.getElementById('studyPlanEmpty');
- if(!list) return;
- list.innerHTML='';
- empty.style.display=studyTasks.length?'none':'block';
- studyTasks.forEach(task=>{
-  const row=document.createElement('div');
-  row.className='lesson';
-  row.style.gap='10px';
-  const check=document.createElement('input');
-  check.type='checkbox';check.checked=!!task.done;check.setAttribute('aria-label','تحديد إنجاز المهمة');
-  check.style.width='19px';check.style.height='19px';check.style.accentColor='#4263eb';check.style.flexShrink='0';
-  check.addEventListener('change',()=>{task.done=check.checked;persistStudyTasks();renderStudyTasks();});
-  const info=document.createElement('div');info.className='lesson-info';
-  const title=document.createElement('strong');title.textContent=task.title;
-  if(task.done) title.style.textDecoration='line-through';
-  const day=document.createElement('small');day.textContent=task.day+(task.done?' • مكتملة':' • لم تكتمل');
-  info.append(title,day);
-  const del=document.createElement('button');del.className='btn btn-outline';del.textContent='حذف';del.style.padding='7px 10px';del.style.fontSize='11px';
-  del.addEventListener('click',()=>{studyTasks=studyTasks.filter(x=>x.id!==task.id);persistStudyTasks();renderStudyTasks();});
-  row.append(check,info,del);list.appendChild(row);
- });
- const done=studyTasks.filter(t=>t.done).length;
- const percent=studyTasks.length?Math.round(done/studyTasks.length*100):0;
- document.getElementById('studyProgressLabel').textContent=percent+'%';
- document.getElementById('studyProgressBar').style.width=percent+'%';
-}
-function addStudyTask(){
- const input=document.getElementById('newTaskTitle');
- const title=input.value.trim();
- if(!title){showMessage('اكتب اسم المهمة أولاً.');input.focus();return;}
- const day=document.getElementById('newTaskDay').value;
- studyTasks.push({id:Date.now(),title,day,done:false});
- input.value='';persistStudyTasks();renderStudyTasks();
- showMessage('تمت إضافة المهمة إلى خطتك.');
-}
-document.getElementById('newTaskTitle')?.addEventListener('keydown',e=>{if(e.key==='Enter')addStudyTask();});
-try{
- document.getElementById('notebookText').value=localStorage.getItem('eduworld_demo_notebook')||'';
- const saved=localStorage.getItem('eduworld_demo_study_tasks');
- studyTasks=saved?JSON.parse(saved):DEFAULT_STUDY_TASKS;
- if(!Array.isArray(studyTasks)) studyTasks=DEFAULT_STUDY_TASKS;
-}catch(e){studyTasks=DEFAULT_STUDY_TASKS;}
-renderStudyTasks();
-</script>
-
-<script type="module">
-import {initializeApp} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
-import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-import {getFirestore,collection,addDoc,getDocs,serverTimestamp} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
-
-const firebaseConfig = {
- apiKey: "AIzaSyBkz8f921DspFYj8eOVCgqDwovqy1d8oJI",
- authDomain: "eduworld-fbc28.firebaseapp.com",
- projectId: "eduworld-fbc28",
- storageBucket: "eduworld-fbc28.firebasestorage.app",
- messagingSenderId: "437368019184",
- appId: "1:437368019184:web:a9667754d58cf5d55f4a35"
-};
-const OWNER_UID = "3GbcdS6iFqVN2cz9U0GoSyB9uB23";
-let auth, db;
-const loginMessage = () => document.getElementById("ownerLoginMessage");
-
-try {
- const app = initializeApp(firebaseConfig);
- auth = getAuth(app);
- db = getFirestore(app);
- window.eduWorldFirebase = {app, auth, db};
-
- onAuthStateChanged(auth, async user => {
-  if (user && user.uid === OWNER_UID) {
-   window.eduOwnerAuthenticated = true;
-   showView("owner");
-   await loadEduBooks();
-  } else {
-   window.eduOwnerAuthenticated = false;
-   if (user) {
-    try { await signOut(auth); } catch (e) {}
-    if (loginMessage()) loginMessage().textContent = "هذا الحساب ليس حساب مالك EduWorld المعتمد.";
-   }
-  }
- });
-} catch (e) {
- console.error("Firebase initialization error:", e);
- window.eduWorldFirebaseError = e;
- if (loginMessage()) loginMessage().textContent = "تعذر تشغيل Firebase. أعد تحميل الصفحة وحاول مرة أخرى.";
-}
-
-window.loginEduOwner = async function () {
- const email = document.getElementById("ownerEmail").value.trim();
- const password = document.getElementById("ownerPassword").value;
- const button = document.getElementById("ownerLoginButton");
- const msg = loginMessage();
- if (!email || !password) { msg.textContent = "أدخل البريد وكلمة المرور."; return; }
- if (!auth) { msg.textContent = "Firebase لم يبدأ بشكل صحيح. أعد تحميل الصفحة."; return; }
- button.disabled = true;
- button.textContent = "جارٍ التحقق...";
- msg.textContent = "جارٍ الاتصال بـ Firebase...";
- try {
-  const result = await signInWithEmailAndPassword(auth, email, password);
-  if (result.user.uid !== OWNER_UID) {
-   await signOut(auth);
-   msg.textContent = "هذا الحساب ليس حساب مالك EduWorld المعتمد.";
-  } else {
-   msg.textContent = "تم التحقق من حساب المالك.";
-  }
- } catch (e) {
-  const messages = {
-   "auth/invalid-email": "صيغة البريد الإلكتروني غير صحيحة.",
-   "auth/invalid-credential": "البريد الإلكتروني أو كلمة المرور غير صحيحين.",
-   "auth/too-many-requests": "محاولات كثيرة. انتظر قليلاً ثم حاول.",
-   "auth/network-request-failed": "تعذر الاتصال. تحقق من الإنترنت.",
-   "auth/unauthorized-domain": "عنوان الموقع غير مضاف إلى Authorized domains في Firebase."
-  };
-  msg.textContent = messages[e.code] || ("تعذر تسجيل الدخول: " + (e.code || e.message || "خطأ غير معروف"));
-  console.error("Firebase sign-in error:", e);
- } finally {
-  button.disabled = false;
-  button.textContent = "تسجيل الدخول";
- }
-};
-
-async function loadEduBooks() {
- const target = document.getElementById("eduFirebaseBooks");
- if (!target) return;
- target.textContent = "جارٍ تحميل الكتب من Firebase...";
- try {
-  const snapshot = await getDocs(collection(db, "books"));
-  target.replaceChildren();
-  if (snapshot.empty) { target.textContent = "لا توجد كتب مسجلة بعد."; return; }
-  snapshot.forEach(docSnap => {
-   const data = docSnap.data();
-   const row = document.createElement("div");
-   row.className = "lesson";
-   row.textContent = [data.name || "كتاب", data.stage || "", data.subject || "", data.status || ""].filter(Boolean).join(" — ");
-   target.appendChild(row);
-  });
- } catch (e) {
-  console.error("Firestore read error:", e);
-  target.textContent = "تعذر تحميل الكتب. رمز الخطأ: " + (e.code || "غير معروف");
- }
-}
-
-window.addEduFirebaseBook = async function () {
- if (!auth?.currentUser || auth.currentUser.uid !== OWNER_UID) {
-  alert("يجب تسجيل الدخول بحساب المالك.");
-  return;
- }
- const name = document.getElementById("eduBookName").value.trim();
- const stage = document.getElementById("eduBookStage").value;
- const subject = document.getElementById("eduBookSubject").value.trim();
- const msg = document.getElementById("eduBookMessage");
- if (!name || !subject) { msg.textContent = "اكتب اسم الكتاب والمادة أولاً."; return; }
- msg.textContent = "جارٍ الحفظ...";
- try {
-  await addDoc(collection(db, "books"), {name, stage, subject, createdAt: serverTimestamp(), status: "draft"});
-  document.getElementById("eduBookName").value = "";
-  document.getElementById("eduBookSubject").value = "";
-  msg.textContent = "تم حفظ بيانات الكتاب كمسودة.";
-  await loadEduBooks();
- } catch (e) {
-  console.error("Firestore write error:", e);
-  msg.textContent = "تعذر الحفظ. رمز الخطأ: " + (e.code || "غير معروف");
- }
-};
-
-window.logoutEduOwner = async function () {
- try { if (auth) await signOut(auth); } catch (e) {}
- window.eduOwnerAuthenticated = false;
- showView("public");
-};
-</script>
-
-</body>
-</html><!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101b3d">
-<title>EduWorld | عالم من المعرفة</title>
-<style>
-:root{
-  --navy:#101b3d;--navy2:#172957;--blue:#4263eb;--cyan:#24b8c7;
-  --purple:#8757e8;--pink:#e85b9b;--orange:#f3a642;--green:#27ae82;
-  --ink:#1d2942;--muted:#73809a;--line:#e8edf5;--paper:#f6f8fc;--white:#fff;
-  --shadow:0 16px 45px rgba(26,42,83,.09);--radius:22px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.65}
-button{font:inherit;cursor:pointer;border:0}
-a{color:inherit;text-decoration:none}
-.app{min-height:100vh}
-.topbar{height:76px;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,58px);position:sticky;top:0;z-index:20}
-.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:21px;color:var(--navy);letter-spacing:-.5px}
-.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--purple) 60%,var(--pink));display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 8px 20px #5369d944}
-.navlinks{display:flex;gap:25px;color:#58657d;font-size:14px}
-.navlinks a:hover{color:var(--blue)}
-.top-actions{display:flex;align-items:center;gap:9px}
-.btn{padding:11px 18px;border-radius:13px;font-weight:700;transition:.2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:linear-gradient(120deg,var(--blue),var(--purple));color:#fff;box-shadow:0 8px 18px #5867d52e}
-.btn-soft{background:#eef1ff;color:var(--blue)}
-.btn-white{background:#fff;color:var(--navy)}
-.btn-outline{border:1px solid #dce3f1;background:#fff;color:var(--ink)}
-.view{display:none}.view.active{display:block}
-.hero{background:radial-gradient(circle at 12% 15%,#3d58c9 0,transparent 29%),radial-gradient(circle at 82% 85%,#7548b8 0,transparent 30%),linear-gradient(120deg,#101b3d,#1b2c60 58%,#263a75);color:#fff;padding:76px clamp(20px,7vw,100px) 80px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff18;border-radius:50%;left:-130px;top:-190px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff06}
-.hero-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center;position:relative;z-index:1}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#ffffff18;border:1px solid #ffffff28;border-radius:30px;padding:7px 13px;font-size:12px;color:#dce5ff}
-.hero h1{font-size:clamp(38px,5vw,65px);line-height:1.2;margin:20px 0 17px;letter-spacing:-1.8px}
-.hero h1 span{background:linear-gradient(90deg,#8fe9ed,#c5a9ff,#ffb6d7);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:#d3dcf4;font-size:17px;max-width:580px;margin:0 0 26px}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.hero-art{min-height:350px;position:relative;display:grid;place-items:center}
-.orbit{width:min(340px,75vw);height:min(340px,75vw);border-radius:50%;border:1px solid #ffffff32;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#ffffff16,transparent 67%)}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed #ffffff38;border-radius:50%;inset:25px;transform:rotate(-25deg)}
-.orbit:after{inset:57px;transform:rotate(35deg)}
-.book-stack{width:160px;height:190px;border-radius:22px;background:linear-gradient(145deg,#ffce78,#f29a4b);box-shadow:18px 20px 0 #8b5be8,35px 39px 0 #24b8c7,0 30px 60px #0005;display:grid;place-items:center;color:#fff;font-size:65px;transform:rotate(-8deg);z-index:1}
-.float-card{position:absolute;background:#fff;color:var(--ink);padding:12px 15px;border-radius:15px;box-shadow:var(--shadow);font-size:13px;font-weight:700}
-.float-one{top:40px;right:0}.float-two{bottom:35px;left:0}.float-card small{display:block;color:var(--muted);font-weight:400}
-.section{max-width:1200px;margin:0 auto;padding:65px 22px}
-.section-head{text-align:center;max-width:680px;margin:0 auto 32px}
-.kicker{color:var(--purple);font-size:12px;font-weight:900;letter-spacing:1px}
-.section h2{font-size:clamp(27px,3vw,38px);margin:8px 0;color:var(--navy)}
-.section-head p{color:var(--muted);margin:0}
-.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feature{background:#fff;border:1px solid var(--line);border-radius:21px;padding:23px;box-shadow:0 7px 24px #24345a08}
-.feature-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:23px;margin-bottom:13px}
-.feature h3{margin:0 0 7px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:13px}
-.ic-blue{background:#edf1ff}.ic-pink{background:#fff0f6}.ic-green{background:#e9faf4}.ic-orange{background:#fff5e7}.ic-purple{background:#f2edff}.ic-cyan{background:#e8f9fb}
-.cta{background:linear-gradient(120deg,#eaf0ff,#f4edff);border:1px solid #e4e8ff;border-radius:25px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.cta h3{margin:0;color:var(--navy);font-size:23px}.cta p{margin:5px 0 0;color:var(--muted)}
-.footer{background:var(--navy);color:#d7def0;padding:30px clamp(20px,5vw,65px);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}
-/* student immersive */
-.student-shell{background:linear-gradient(135deg,#f1f4ff,#fbf7ff 55%,#effbfb);min-height:calc(100vh - 76px);padding:30px clamp(15px,4vw,55px) 55px}
-.student-wrap{max-width:1200px;margin:auto}
-.welcome{background:linear-gradient(115deg,#4059d5,#7854d7 62%,#b45bba);border-radius:27px;padding:29px 32px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;position:relative}
-.welcome:after{content:"✦";font-size:180px;color:#ffffff13;position:absolute;left:40px;top:-60px}
-.welcome h1{font-size:29px;margin:0 0 5px}.welcome p{margin:0;color:#e2e6ff}
-.student-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
-.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:0 8px 22px #263b6c08}
-.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;color:var(--navy);margin-top:5px}
-.student-columns{display:grid;grid-template-columns:1.4fr .8fr;gap:18px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:21px;padding:21px;box-shadow:0 8px 25px #263b6c08}
-.panel-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.panel-title h3{margin:0;font-size:18px}
-.lesson{display:flex;align-items:center;gap:13px;padding:13px 0;border-bottom:1px solid #eef1f6}.lesson:last-child{border:0}
-.lesson-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:20px;flex-shrink:0}
-.lesson-info{flex:1}.lesson-info strong{display:block;font-size:14px}.lesson-info small{color:var(--muted);font-size:12px}
-.progress{height:7px;background:#edf0f7;border-radius:20px;overflow:hidden;margin-top:7px}.progress span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
-.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.quick{border:1px solid var(--line);border-radius:16px;padding:15px;text-align:right;background:#fff}.quick b{display:block;font-size:13px;margin-top:6px}.quick span{font-size:22px}
-/* owner dashboard */
-.owner-layout{display:grid;grid-template-columns:255px 1fr;min-height:calc(100vh - 76px);background:#f4f6fb}
-.sidebar{background:#111d40;color:#dce4fa;padding:23px 15px;min-height:100%;position:relative}
-.owner-brand{display:flex;gap:10px;align-items:center;padding:0 9px 23px;border-bottom:1px solid #ffffff19;margin-bottom:17px;color:#fff;font-weight:900}
-.owner-brand .brand-mark{width:37px;height:37px;font-size:18px}
-.side-label{color:#8190b7;font-size:10px;font-weight:900;padding:13px 10px 6px}
-.side-btn{width:100%;text-align:right;color:#dce4fa;background:transparent;padding:10px 11px;border-radius:11px;margin:2px 0;font-size:12px;display:flex;align-items:center;gap:10px}
-.side-btn:hover,.side-btn.active{background:#ffffff17;color:#fff}
-.side-btn .sym{width:22px;text-align:center;font-size:16px}
-.owner-main{padding:27px clamp(15px,3vw,34px);min-width:0}
-.owner-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
-.owner-top h1{font-size:25px;margin:0;color:var(--navy)}.owner-top p{margin:3px 0 0;color:var(--muted);font-size:12px}
-.owner-content{display:none}.owner-content.active{display:block}
-.owner-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:17px}
-.kpi{background:#fff;border:1px solid var(--line);border-radius:17px;padding:16px;box-shadow:0 6px 18px #263b6c08}
-.kpi span{font-size:12px;color:var(--muted)}.kpi strong{display:block;font-size:25px;color:var(--navy);margin-top:4px}
-.owner-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}
-.bar-row{display:grid;grid-template-columns:95px 1fr 35px;gap:10px;align-items:center;margin:13px 0;font-size:12px}
-.bar{height:9px;background:#eef1f7;border-radius:20px;overflow:hidden}.bar i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--purple))}
-.activity{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid #eef1f6;font-size:12px}.dot{width:9px;height:9px;border-radius:50%;margin-top:6px;flex-shrink:0}
-.admin-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.admin-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px;text-align:right;min-height:130px;transition:.2s}
-.admin-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cbd4f8}
-.admin-card .symbol{font-size:23px}.admin-card h3{font-size:14px;margin:7px 0 3px}.admin-card p{font-size:11px;color:var(--muted);margin:0}
-.tag{display:inline-block;padding:4px 9px;border-radius:20px;font-size:10px;background:#edf8f4;color:#16835e}
-.notice{padding:14px;border-radius:14px;background:#fff8e9;border:1px solid #ffedc9;color:#805619;font-size:12px;margin-bottom:15px}
-.table{width:100%;border-collapse:collapse;font-size:12px}.table th,.table td{text-align:right;padding:12px 9px;border-bottom:1px solid #edf0f5}.table th{color:var(--muted);font-weight:700}
-.mobile-menu{display:none}
-@media(max-width:900px){
- .navlinks{display:none}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:270px}.feature-grid{grid-template-columns:repeat(2,1fr)}
- .owner-layout{grid-template-columns:1fr}.sidebar{display:none}.sidebar.mobile-open{display:block;position:absolute;z-index:15;width:260px;box-shadow:0 20px 40px #0003}
- .mobile-menu{display:inline-flex}.owner-kpis{grid-template-columns:repeat(2,1fr)}.admin-cards{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:620px){
- .topbar{height:66px;padding:0 13px}.brand{font-size:18px}.brand-mark{width:37px;height:37px}.top-actions .btn{padding:9px 11px;font-size:12px}
- .hero{padding:48px 20px 55px}.hero h1{font-size:39px}.hero p{font-size:14px}.hero-art{min-height:240px}
- .section{padding:45px 16px}.feature-grid{grid-template-columns:1fr}.cta{display:block}.cta .btn{margin-top:16px}
- .student-shell{padding:17px 12px 35px}.welcome{padding:22px;display:block}.welcome h1{font-size:24px}.welcome .btn{margin-top:15px}
- .student-stats{grid-template-columns:repeat(2,1fr);gap:9px}.student-columns{grid-template-columns:1fr}.panel{padding:16px}
- .owner-main{padding:18px 12px}.owner-top h1{font-size:21px}.owner-kpis{gap:8px}.kpi{padding:12px}.kpi strong{font-size:21px}
- .owner-grid{grid-template-columns:1fr}.admin-cards{grid-template-columns:repeat(2,1fr);gap:9px}.admin-card{padding:13px;min-height:120px}
- .table{min-width:540px}.table-wrap{overflow:auto}.float-one{right:-8px}.float-two{left:-8px}
-}
-</style>
-</head>
-<body>
-<div class="app">
-<header class="topbar">
-  <a class="brand" href="#" onclick="showView('public');return false"><span class="brand-mark">✦</span><span>EduWorld</span></a>
-  <nav class="navlinks"><a href="#features">مميزاتنا</a><a href="#journey">رحلتك التعليمية</a><a href="#about">عن المنصة</a></nav>
-  <div class="top-actions">
-    <button class="btn btn-soft" onclick="showView('student')">عالم الطالب</button>
-    <button class="btn btn-primary" onclick="showView('ownerLogin')">دخول المالك</button>
-  </div>
-</header>
-
-<main id="publicView" class="view active">
-  <section class="hero">
-    <div class="hero-grid">
-      <div>
-        <span class="eyebrow">✦ تعلّم بذكاء • تقدّم بثقة</span>
-        <h1>افتح باب المعرفة<br><span>واصنع مستقبلك</span></h1>
-        <p>رحلتك التعليمية أصبحت أكثر وضوحاً ومتعة. تعلّم مناهجك، اكتشف قدراتك، وتقدّم خطوة بخطوة مع أدوات تعليمية ذكية.</p>
-        <div class="hero-buttons">
-          <button class="btn btn-white" onclick="showView('student')">استكشف عالم الطالب ←</button>
-          <button class="btn" style="color:#fff;border:1px solid #ffffff66;background:#ffffff12" onclick="document.getElementById('features').scrollIntoView()">اكتشف المميزات</button>
-        </div>
-      </div>
-      <div class="hero-art">
-        <div class="orbit"><div class="book-stack">✧</div><div class="float-card float-one">🎓 تعلّم بطريقتك<small>محتوى يناسبك</small></div><div class="float-card float-two">⚡ تقدّم مستمر<small>خطتك في مكان واحد</small></div></div>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="features">
-    <div class="section-head"><span class="kicker">اكتشف EduWorld</span><h2>كل ما تحتاجه لرحلة تعليمية أفضل</h2><p>بيئة تعليمية تجمع المحتوى المنظم والأدوات الذكية والتجربة الممتعة.</p></div>
-    <div class="feature-grid">
-      <article class="feature"><div class="feature-icon ic-blue">📚</div><h3>مكتبة تعليمية منظمة</h3><p>مناهج وكتب ودروس مرتبة حسب المرحلة والصف والمادة.</p></article>
-      <article class="feature"><div class="feature-icon ic-purple">✨</div><h3>مساعد تعليمي ذكي</h3><p>شرح مبسط وأمثلة وتدريبات تساعدك على فهم الدروس.</p></article>
-      <article class="feature"><div class="feature-icon ic-pink">🎬</div><h3>دروس كرتونية</h3><p>شخصيات تعليمية ومحتوى بصري يجعل التعلم أكثر تفاعلاً.</p></article>
-      <article class="feature"><div class="feature-icon ic-green">📝</div><h3>اختبارات وتدريبات</h3><p>اختبر فهمك وتعرّف على نقاط القوة والموضوعات التي تحتاج مراجعة.</p></article>
-      <article class="feature"><div class="feature-icon ic-orange">🚀</div><h3>البرمجة واللغات</h3><p>ابدأ رحلة اكتشاف البرمجة وتعلّم لغات جديدة خطوة بخطوة.</p></article>
-      <article class="feature"><div class="feature-icon ic-cyan">🧭</div><h3>خطة تعلم شخصية</h3><p>نظّم وقتك وتابع تقدمك وإنجازاتك التعليمية.</p></article>
-    </div>
-  </section>
-  <section class="section" id="journey">
-    <div class="cta"><div><h3>مستعد تبدأ رحلتك؟</h3><p>اكتشف تجربة الطالب في النموذج الأولي للمنصة.</p></div><button class="btn btn-primary" onclick="showView('student')">الدخول إلى عالم الطالب ←</button></div>
-  </section>
-  <footer class="footer" id="about"><strong>✦ EduWorld</strong><span>منصة تعليمية عربية قيد التطوير — نموذج تجريبي للتصميم</span><span>© EduWorld</span></footer>
-</main>
-
-<section id="studentView" class="view student-shell">
- <div class="student-wrap">
-  <div class="welcome"><div><span class="eyebrow">مساحتك التعليمية</span><h1>أهلاً بك في عالمك، يا بطل! 👋</h1><p>كل خطوة صغيرة تقرّبك من هدفك. هيا نكمل رحلتنا اليوم.</p></div><button class="btn btn-white" onclick="showView('public')">العودة للرئيسية</button></div>
-  <div class="student-stats">
-   <div class="stat"><small>الدروس المكتملة</small><strong>12</strong><span class="tag">+3 هذا الأسبوع</span></div>
-   <div class="stat"><small>ساعات التعلم</small><strong>8.5</strong><small>ساعة هذا الشهر</small></div>
-   <div class="stat"><small>إنجازاتك</small><strong>6 🏅</strong><small>واصل التقدم</small></div>
-   <div class="stat"><small>تقدم خطتك</small><strong>68%</strong><div class="progress"><span style="width:68%"></span></div></div>
-  </div>
-  <div class="student-columns">
-   <div class="panel"><div class="panel-title"><h3>تابع التعلم من حيث توقفت</h3><span class="tag">خطتك اليوم</span></div>
-    <div class="lesson"><div class="lesson-icon ic-blue">📐</div><div class="lesson-info"><strong>الرياضيات — المعادلات</strong><small>الصف الثاني الإعدادي • الدرس الثالث</small><div class="progress"><span style="width:72%"></span></div></div><button class="btn btn-soft" onclick="demoNotice()">متابعة</button></div>
-    <div class="lesson"><div class="lesson-icon ic-green">🧪</div><div class="lesson-info"><strong>العلوم — الطاقة</strong><small>مراجعة الدرس السابق</small><div class="progress"><span style="width:45%"></span></div></div><button class="btn btn-soft" onclick="demoNotice()">متابعة</button></div>
-    <div class="lesson"><div class="lesson-icon ic-pink">📖</div><div class="lesson-info"><strong>اللغة العربية — القراءة</strong><small>درس جديد • 15 دقيقة</small><div class="progress"><span style="width:10%"></span></div></div><button class="btn btn-soft" onclick="demoNotice()">ابدأ</button></div>
-   </div>
-   <div class="panel"><div class="panel-title"><h3>اختصارات عالمك</h3></div><div class="quick-grid">
-    <button class="quick" onclick="demoNotice()"><span>📚</span><b>المكتبة</b></button>
-    <button class="quick" onclick="demoNotice()"><span>🤖</span><b>اسأل المساعد</b></button>
-    <button class="quick" onclick="demoNotice()"><span>📝</span><b>الاختبارات</b></button>
-    <button class="quick" onclick="document.getElementById('study-planner').scrollIntoView({behavior:'smooth'})"><span>🧠</span><b>خطط المذاكرة</b></button>
-    <button class="quick" onclick="demoNotice()"><span>💻</span><b>أكاديمية البرمجة</b></button>
-    <button class="quick" onclick="document.getElementById('private-notebook').scrollIntoView({behavior:'smooth'})"><span>📔</span><b>المفكرة الخاصة</b></button>
-   </div></div>
-  </div>
-  <div class="student-columns" style="margin-top:18px" id="study-planner">
-   <div class="panel">
-    <div class="panel-title"><h3>🗓️ خطة المذاكرة</h3><span class="tag">خطتك الشخصية</span></div>
-    <p style="margin:-8px 0 14px;color:var(--muted);font-size:12px">أضف مهامك وحدد ما أنجزته. ستُحفظ تغييراتك على هذا الجهاز.</p>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
-     <input id="newTaskTitle" type="text" placeholder="مثال: مراجعة درس الكسور" style="flex:1;min-width:150px;border:1px solid #e3e8f2;border-radius:12px;padding:10px;font:inherit;font-size:13px">
-     <select id="newTaskDay" style="border:1px solid #e3e8f2;border-radius:12px;padding:9px;font:inherit;font-size:12px;background:#fff">
-      <option value="الأحد">الأحد</option><option value="الاثنين">الاثنين</option><option value="الثلاثاء">الثلاثاء</option><option value="الأربعاء">الأربعاء</option><option value="الخميس">الخميس</option><option value="الجمعة">الجمعة</option><option value="السبت">السبت</option>
+    <div class="panel">
+     <div class="panel-title"><h3>إدارة المكتبة التعليمية</h3></div>
+     <p style="font-size:12px;color:var(--muted)">إضافة بيانات الكتاب كمسودة. رفع ملف PDF نفسه يحتاج إعداد Storage وقواعد أمان منفصلة.</p>
+     <label for="eduBookName">اسم الكتاب</label>
+     <input id="eduBookName" class="field" placeholder="مثال: كتاب الرياضيات">
+     <label for="eduBookStage">المرحلة الدراسية</label>
+     <select id="eduBookStage" class="field">
+      <option value="ابتدائي">المرحلة الابتدائية</option>
+      <option value="إعدادي">المرحلة الإعدادية</option>
+      <option value="ثانوي">المرحلة الثانوية</option>
+      <option value="بكالوريا">البكالوريا المصرية</option>
      </select>
-     <button class="btn btn-primary" onclick="addStudyTask()">إضافة مهمة</button>
+     <label for="eduBookSubject">المادة</label>
+     <input id="eduBookSubject" class="field" placeholder="اسم المادة">
+     <button class="btn btn-primary" onclick="addEduFirebaseBook()">حفظ بيانات الكتاب</button>
+     <p id="eduBookMessage" role="status"></p>
+     <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+     <h3>الكتب المسجلة</h3>
+     <div id="eduFirebaseBooks">لم يتم تحميل الكتب بعد.</div>
     </div>
-    <div id="studyTaskList"></div>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:15px"><span style="font-size:12px;color:var(--muted)">إنجاز الخطة</span><strong id="studyProgressLabel" style="color:var(--blue)">0%</strong></div>
-    <div class="progress"><span id="studyProgressBar" style="width:0%"></span></div>
-    <p id="studyPlanEmpty" style="display:none;color:var(--muted);font-size:12px;text-align:center;padding:15px">لا توجد مهام بعد. أضف أول مهمة لمذاكرتك.</p>
    </div>
-   <div class="panel" id="private-notebook">
-    <div class="panel-title"><h3>📔 مفكرتي الخاصة</h3><span class="tag">مساحة شخصية</span></div>
-    <p style="margin:-8px 0 12px;color:var(--muted);font-size:12px">اكتب ملاحظاتك وأفكارك وتذكيراتك الدراسية. يمكنك الرجوع إليها من نفس الجهاز والمتصفح.</p>
-    <label for="notebookText" style="display:block;font-size:12px;font-weight:700;margin-bottom:7px">ملاحظاتي</label>
-    <textarea id="notebookText" rows="7" placeholder="اكتب ملاحظتك هنا..." style="width:100%;resize:vertical;border:1px solid #e3e8f2;border-radius:13px;padding:12px;font:inherit;font-size:13px;outline-color:var(--blue)"></textarea>
-    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:11px">
-     <button class="btn btn-primary" onclick="saveNotebook()">حفظ المفكرة</button>
-     <button class="btn btn-outline" onclick="clearNotebook()">مسح النص</button>
+
+   <!-- exams -->
+   <div class="owner-content" id="page-exams">
+    <div class="panel">
+     <h3>الاختبارات والامتحانات</h3>
+     <div class="notice">إنشاء الاختبارات واعتمادها ونشرها يحتاج إلى نظام بنك أسئلة وقاعدة بيانات وصلاحيات مراجعة.</div>
+     <p>حالة المركز: قيد التجهيز.</p>
     </div>
-    <p style="font-size:11px;color:var(--muted);margin:11px 0 0">الحفظ في هذه النسخة محلي على هذا الجهاز والمتصفح فقط. المزامنة الآمنة بين الأجهزة ستُضاف عند ربط حساب الطالب بقاعدة بيانات المنصة.</p>
    </div>
-  </div>
- </div>
-</section>
 
-
-<section id="ownerLoginView" class="view">
- <div class="section" style="max-width:620px">
-  <div class="panel">
-   <h2 style="margin-top:0">🔐 دخول مالك EduWorld</h2>
-   <p style="color:var(--muted)">سجّل الدخول بحساب المالك المعتمد.</p>
-   <label for="ownerEmail">البريد الإلكتروني</label>
-   <input id="ownerEmail" class="field" type="email" autocomplete="username" placeholder="البريد الإلكتروني">
-   <label for="ownerPassword">كلمة المرور</label>
-   <input id="ownerPassword" class="field" type="password" autocomplete="current-password" placeholder="كلمة المرور">
-   <button id="ownerLoginButton" class="btn btn-primary" onclick="loginEduOwner()">تسجيل الدخول</button>
-   <p id="ownerLoginMessage" role="status" aria-live="polite" style="color:var(--muted)"></p>
-   <div class="notice">لا تشارك كلمة المرور مع أي شخص. لوحة المالك تتطلب حساب Firebase المصرح به.</div>
-  </div>
- </div>
-</section>
-
-<section id="ownerView" class="view">
- <div class="owner-layout">
-  <aside class="sidebar" id="sidebar">
-   <div class="owner-brand"><span class="brand-mark">✦</span><span>EduWorld <small style="display:block;color:#9eacd0;font-size:10px;font-weight:400">OWNER CONTROL</small></span></div>
-   <div class="side-label">الرئيسية</div>
-   <button class="side-btn active" data-target="overview"><span class="sym">▦</span>نظرة عامة</button>
-   <div class="side-label">إدارة المنصة</div>
-   <button class="side-btn" data-target="students"><span class="sym">👥</span>الطلاب والتسجيل والقبول</button>
-   <button class="side-btn" data-target="content"><span class="sym">📚</span>المناهج والمحتوى</button>
-   <button class="side-btn" data-target="exams"><span class="sym">📝</span>الاختبارات والامتحانات</button>
-   <button class="side-btn" data-target="ai"><span class="sym">✨</span>إدارة الذكاء الاصطناعي</button>
-   <button class="side-btn" data-target="competitions"><span class="sym">🏆</span>المسابقات والجوائز</button>
-   <div class="side-label">المراكز الإدارية</div>
-   <button class="side-btn" data-target="support"><span class="sym">🎧</span>الدعم والبلاغات</button>
-   <button class="side-btn" data-target="notifications"><span class="sym">🔔</span>الإشعارات والإعلانات</button>
-   <button class="side-btn" data-target="languages"><span class="sym">🌐</span>اللغات والترجمة</button>
-   <button class="side-btn" data-target="design"><span class="sym">🎨</span>التصميم والهوية</button>
-   <button class="side-btn" data-target="reports"><span class="sym">📊</span>التقارير والإحصائيات</button>
-   <button class="side-btn" data-target="security"><span class="sym">🛡️</span>الأمان والصلاحيات</button>
-   <button class="side-btn" data-target="backup"><span class="sym">💾</span>النسخ الاحتياطي</button>
-   <button class="side-btn" data-target="monitor"><span class="sym">📡</span>مراقبة الأداء</button>
-   <button class="side-btn" data-target="beta"><span class="sym">🧪</span>إدارة الإطلاق التجريبي</button>
-   <button class="side-btn" data-target="settings"><span class="sym">⚙️</span>إعدادات وهيكل المنصة</button>
-   <div style="padding:17px 8px 0"><button class="side-btn" onclick="showView('public')">↩ العودة للواجهة العامة</button></div>
-  </aside>
-  <div class="owner-main">
-   <div class="owner-top"><div style="display:flex;gap:12px;align-items:center"><button class="btn btn-outline mobile-menu" onclick="document.getElementById('sidebar').classList.toggle('mobile-open')">☰</button><div><h1 id="ownerTitle">نظرة عامة</h1><p>مساحة إدارة EduWorld — نموذج واجهات تجريبي</p></div></div><span class="tag">وضع التصميم</span></div>
-   <div class="owner-content active" id="page-overview">
-    <div class="notice">هذه بيانات توضيحية للتصميم فقط، وليست بيانات طلاب حقيقية أو إحصائيات فعلية.</div>
-    <div class="owner-kpis">
-     <div class="kpi"><span>إجمالي الطلاب التجريبي</span><strong>1,248</strong><small style="color:var(--green)">↗ مثال توضيحي</small></div>
-     <div class="kpi"><span>طلبات تسجيل جديدة</span><strong>36</strong><small style="color:var(--muted)">تحتاج مراجعة</small></div>
-     <div class="kpi"><span>بلاغات مفتوحة</span><strong>08</strong><small style="color:var(--orange)">مثال توضيحي</small></div>
-     <div class="kpi"><span>حالة الخدمات</span><strong style="color:var(--green)">مستقرة</strong><small style="color:var(--muted)">حالة شكلية</small></div>
+   <!-- ai -->
+   <div class="owner-content" id="page-ai">
+    <div class="panel">
+     <h3>إدارة الذكاء الاصطناعي</h3>
+     <div class="notice">لن يُنشر أي شرح أو سؤال مولّد آلياً للطلاب قبل مراجعته واعتماده من المالك.</div>
+     <p>ربط نموذج الذكاء الاصطناعي يحتاج خدمة خلفية آمنة. لا تضع مفاتيح API السرية داخل ملف HTML.</p>
     </div>
-    <div class="owner-grid">
-     <div class="panel"><div class="panel-title"><h3>نظرة على نشاط التعلم</h3><span class="tag">بيانات افتراضية</span></div>
-      <div class="bar-row"><span>الرياضيات</span><div class="bar"><i style="width:82%"></i></div><b>82%</b></div>
-      <div class="bar-row"><span>العلوم</span><div class="bar"><i style="width:67%"></i></div><b>67%</b></div>
-      <div class="bar-row"><span>اللغة العربية</span><div class="bar"><i style="width:74%"></i></div><b>74%</b></div>
-      <div class="bar-row"><span>الإنجليزية</span><div class="bar"><i style="width:58%"></i></div><b>58%</b></div>
-     </div>
-     <div class="panel"><div class="panel-title"><h3>آخر الأنشطة</h3></div>
-      <div class="activity"><i class="dot" style="background:var(--blue)"></i><span>طلب تسجيل جديد <small style="display:block;color:var(--muted)">منذ 12 دقيقة — مثال</small></span></div>
-      <div class="activity"><i class="dot" style="background:var(--orange)"></i><span>بلاغ يحتاج مراجعة <small style="display:block;color:var(--muted)">منذ ساعة — مثال</small></span></div>
-      <div class="activity"><i class="dot" style="background:var(--green)"></i><span>مسودة محتوى بانتظار الاعتماد <small style="display:block;color:var(--muted)">اليوم — مثال</small></span></div>
-     </div>
-    </div>
-    <div style="margin-top:17px"><div class="panel-title"><h3>الوصول السريع للمراكز</h3></div><div class="admin-cards" id="quickAdmin"></div></div>
    </div>
-   <div class="owner-content" id="page-students"><div class="notice">إدارة التسجيل والقبول: لا يتم تفعيل الحساب إلا بعد التحقق من البريد واستكمال البيانات ومراجعة الطلب وفق سياسة القبول.</div><div class="panel"><div class="panel-title"><h3>طلبات التسجيل</h3><span class="tag">بيانات توضيحية</span></div><div class="table-wrap"><table class="table"><thead><tr><th>رقم الطلب</th><th>المرحلة</th><th>حالة البريد</th><th>حالة الطلب</th><th>الإجراء</th></tr></thead><tbody><tr><td>EW-1024</td><td>الثاني الإعدادي</td><td>تم التحقق</td><td>بانتظار المراجعة</td><td><button class="btn btn-soft" onclick="demoNotice()">مراجعة</button></td></tr><tr><td>EW-1025</td><td>الأول الثانوي</td><td>غير متحقق</td><td>بيانات غير مكتملة</td><td><button class="btn btn-soft" onclick="demoNotice()">عرض</button></td></tr><tr><td>EW-1026</td><td>السادس الابتدائي</td><td>تم التحقق</td><td>مكتمل</td><td><button class="btn btn-soft" onclick="demoNotice()">مراجعة</button></td></tr></tbody></table></div></div></div>
-   <div class="owner-content" id="page-content">
-<div class="panel" style="margin-top:18px">
- <h3>📚 الكتب المرتبطة بـ Firebase</h3>
- <label for="eduBookName">اسم الكتاب</label>
- <input id="eduBookName" class="field" placeholder="اسم الكتاب">
- <label for="eduBookStage">المرحلة الدراسية</label>
- <select id="eduBookStage" class="field">
-  <option>ابتدائي</option><option>إعدادي</option><option>ثانوي</option><option>بكالوريا</option>
- </select>
- <label for="eduBookSubject">المادة</label>
- <input id="eduBookSubject" class="field" placeholder="المادة">
- <button class="btn btn-primary" onclick="addEduFirebaseBook()">حفظ بيانات الكتاب</button>
- <p id="eduBookMessage" style="color:var(--muted)"></p>
- <div id="eduFirebaseBooks">سجّل الدخول لتحميل الكتب.</div>
- <button class="btn btn-outline" onclick="logoutEduOwner()">تسجيل الخروج</button>
- <p class="notice">يُحفظ وصف الكتاب في Firestore. رفع ملفات PDF يحتاج إعداد خدمة تخزين منفصلة.</p>
-</div>
-<div class="admin-cards"><div class="admin-card"><span class="symbol">📘</span><h3>إدارة الكتب والمناهج</h3><p>رفع وتنظيم المحتوى المرخص وربطه بالصفوف والمواد.</p></div><div class="admin-card"><span class="symbol">🧩</span><h3>الوحدات والدروس</h3><p>إدارة الدروس والوسائط والملخصات.</p></div><div class="admin-card"><span class="symbol">📝</span><h3>مراجعة المحتوى</h3><p>مسودات AI ومراجعة المالك قبل النشر.</p></div></div></div>
-   <div class="owner-content" id="page-exams"><div class="admin-cards"><div class="admin-card"><span class="symbol">✍️</span><h3>اختبارات الدروس</h3><p>اختبارات تلقائية وفق قواعد معتمدة.</p></div><div class="admin-card"><span class="symbol">📅</span><h3>الامتحانات الشهرية والفصلية</h3><p>مراجعة واعتماد المالك قبل النشر.</p></div><div class="admin-card"><span class="symbol">🗂️</span><h3>بنك الأسئلة</h3><p>تصنيف وإصدارات ومصادر الأسئلة.</p></div></div></div>
-   <div class="owner-content" id="page-ai"><div class="notice">Owner-Controlled AI: يقترح وينشئ المسودات، ولا ينشر محتوى جديداً دون الموافقة المطلوبة.</div><div class="admin-cards"><div class="admin-card"><span class="symbol">🤖</span><h3>إعدادات المساعد</h3><p>نطاق الإجابة والسياسات التعليمية.</p></div><div class="admin-card"><span class="symbol">🧠</span><h3>مراجعة مخرجات AI</h3><p>مراجعة الشروحات والملخصات والتدريبات.</p></div><div class="admin-card"><span class="symbol">📈</span><h3>جودة الإجابات</h3><p>عينات مراجعة ومتابعة الطلبات الفاشلة.</p></div></div></div>
-   <div class="owner-content" id="page-competitions"><div class="admin-cards"><div class="admin-card"><span class="symbol">🏆</span><h3>إنشاء مسابقة</h3><p>المادة والصف والموعد والشروط.</p></div><div class="admin-card"><span class="symbol">🥇</span><h3>النتائج والفائزون</h3><p>مراجعة النتائج واعتمادها.</p></div><div class="admin-card"><span class="symbol">🎖️</span><h3>الشهادات والجوائز</h3><p>إصدار شهادات وفق شروط معتمدة.</p></div></div></div>
-   <div class="owner-content" id="page-support"><div class="panel"><div class="panel-title"><h3>مركز الدعم والبلاغات</h3><span class="tag">نموذج واجهة</span></div><p style="color:var(--muted);font-size:13px">استقبال البلاغات التقنية والتعليمية، تصنيف الأولوية، متابعة الحالة والرد على الطالب. كل طالب يرى بلاغاته فقط.</p></div></div>
-   <div class="owner-content" id="page-notifications"><div class="admin-cards"><div class="admin-card"><span class="symbol">📣</span><h3>إعلانات الطلاب</h3><p>إنشاء وجدولة الإعلانات والفئات المستهدفة.</p></div><div class="admin-card"><span class="symbol">🔔</span><h3>إشعارات الطالب</h3><p>الدروس والاختبارات والإنجازات.</p></div><div class="admin-card"><span class="symbol">🛎️</span><h3>تنبيهات المالك</h3><p>التسجيلات والبلاغات وتحديثات النظام.</p></div></div></div>
-   <div class="owner-content" id="page-languages"><div class="panel"><h3>مركز اللغات والترجمة</h3><p style="color:var(--muted)">إدارة لغات الواجهة والمصطلحات والترجمات. لغة واجهة التطبيق مستقلة عن لغة المادة التعليمية، وترجمات AI تحتاج مراجعة قبل النشر.</p></div></div>
-   <div class="owner-content" id="page-design"><div class="panel"><h3>مركز التصميم والهوية البصرية</h3><p style="color:var(--muted)">إدارة الشعار والألوان والخطوط والشخصيات والقوالب والشهادات، مع الاحتفاظ بالإصدارات السابقة واعتماد التغييرات قبل النشر.</p></div></div>
-   <div class="owner-content" id="page-reports"><div class="panel"><h3>مركز التقارير والإحصائيات</h3><p style="color:var(--muted)">تقارير الطلاب والأداء والمناهج وAI والدعم، مع فلاتر زمنية وتصدير عند ربط النظام الفعلي. لا تعرض البيانات الافتراضية على أنها حقيقية.</p></div></div>
-   <div class="owner-content" id="page-security"><div class="admin-cards"><div class="admin-card"><span class="symbol">🔐</span><h3>الصلاحيات</h3><p>فصل صلاحيات المالك والطالب.</p></div><div class="admin-card"><span class="symbol">🧾</span><h3>سجل العمليات</h3><p>توثيق الإجراءات الإدارية المهمة.</p></div><div class="admin-card"><span class="symbol">🛡️</span><h3>حماية الحسابات</h3><p>التحقق وإدارة الجلسات ومحاولات الدخول.</p></div></div></div>
-   <div class="owner-content" id="page-backup"><div class="panel"><h3>مركز النسخ الاحتياطي والاستعادة</h3><p style="color:var(--muted)">متابعة نسخ قاعدة البيانات والملفات كلٌ على حدة، وسجل النسخ واختبارات الاستعادة. لا توجد عملية نسخ فعلية في هذا النموذج.</p></div></div>
-   <div class="owner-content" id="page-monitor"><div class="panel"><h3>مركز مراقبة أداء المنصة</h3><p style="color:var(--muted)">تصور لمراقبة تسجيل الدخول وقاعدة البيانات والمكتبة وAI وحفظ التقدم والأخطاء والانقطاعات. يحتاج ربطاً تقنياً قبل عرض بيانات حقيقية.</p></div></div>
+
+   <!-- competitions -->
+   <div class="owner-content" id="page-competitions">
+    <div class="panel">
+     <h3>المسابقات والجوائز</h3>
+     <p>إدارة المسابقات والمحاولات والشهادات وسجل التحقق قيد التجهيز.</p>
+    </div>
+   </div>
+
+   <!-- support -->
+   <div class="owner-content" id="page-support">
+    <div class="panel">
+     <h3>مركز الدعم والبلاغات</h3>
+     <p>سيتم ربط البلاغات بقاعدة البيانات حتى يستطيع المالك متابعتها والرد عليها.</p>
+    </div>
+   </div>
+
+   <!-- notifications -->
+   <div class="owner-content" id="page-notifications">
+    <div class="panel">
+     <h3>الإشعارات والإعلانات</h3>
+     <p>إعداد مركز إشعارات للطلاب والمالك. لا توجد رسائل تلقائية لأولياء الأمور.</p>
+    </div>
+   </div>
+
+   <!-- languages -->
+   <div class="owner-content" id="page-languages">
+    <div class="panel">
+     <h3>اللغات والترجمة</h3>
+     <p>لغة واجهة المنصة مستقلة عن لغة المادة التعليمية. الترجمة الكاملة قيد التجهيز.</p>
+    </div>
+   </div>
+
+   <!-- design -->
+   <div class="owner-content" id="page-design">
+    <div class="panel">
+     <h3>التصميم والهوية</h3>
+     <p>الهوية الحالية: EduWorld — تصميم متعدد الألوان.</p>
+     <p>واجهة عامة Editorial، لوحة المالك Dashboard، وعالم الطالب Immersive.</p>
+    </div>
+   </div>
+
+   <!-- reports -->
+   <div class="owner-content" id="page-reports">
+    <div class="panel">
+     <h3>التقارير والإحصائيات</h3>
+     <div class="notice">لن يتم عرض أرقام افتراضية على أنها نتائج حقيقية. التقارير ستُبنى من بيانات فعلية بعد ربط المنصة.</div>
+    </div>
+   </div>
+
+   <!-- security -->
+   <div class="owner-content" id="page-security">
+    <div class="panel">
+     <h3>الأمان والصلاحيات</h3>
+     <div class="notice">إخفاء رابط لوحة المالك لا يكفي لحمايتها. يجب تطبيق التحقق من هوية المالك في Firebase وقواعد أمان الخادم.</div>
+     <ul>
+      <li>المالك وحده يدير المحتوى والهيكل.</li>
+      <li>كل طالب يستطيع الوصول إلى بياناته فقط.</li>
+      <li>لا تظهر كلمات المرور في لوحة المالك.</li>
+      <li>لا تُفتح قاعدة البيانات للقراءة والكتابة العامة.</li>
+     </ul>
+    </div>
+   </div>
+
+   <!-- backup -->
+   <div class="owner-content" id="page-backup">
+    <div class="panel">
+     <h3>النسخ الاحتياطي</h3>
+     <p>النسخ الاحتياطي المجدول والاستعادة يحتاجان خدمة خادمية منفصلة وصلاحيات إدارية آمنة.</p>
+    </div>
+   </div>
+
+   <!-- monitor -->
+   <div class="owner-content" id="page-monitor">
+    <div class="panel">
+     <h3>مراقبة الأداء</h3>
+     <p>مراقبة الأخطاء وسرعة التحميل والمزامنة قيد التجهيز.</p>
+    </div>
+   </div>
+
+   <!-- beta -->
    <div class="owner-content" id="page-beta">
-    <div class="notice">خطة معتمدة تصميمياً: فتح التسجيل للجميع بعد اجتياز الحد الأدنى من اختبارات الأمان والجاهزية، ومدة التجربة أربعة أشهر.</div>
-    <div class="owner-kpis"><div class="kpi"><span>مدة التجربة</span><strong>4 أشهر</strong></div><div class="kpi"><span>طريقة التسجيل</span><strong style="font-size:18px">مفتوح للجميع</strong></div><div class="kpi"><span>تقارير المتابعة</span><strong>4</strong><small>تقرير شهري مخطط</small></div><div class="kpi"><span>قرار الإطلاق</span><strong style="font-size:17px">بعد التقييم</strong></div></div>
-    <div class="admin-cards"><div class="admin-card"><span class="symbol">📨</span><h3>الشكاوى والبلاغات</h3><p>تصنيف ومتابعة وإغلاق البلاغات بعد التحقق.</p></div><div class="admin-card"><span class="symbol">🧰</span><h3>متابعة الإصلاحات</h3><p>مفتوحة، قيد الإصلاح، تم الإصلاح، تم الاختبار.</p></div><div class="admin-card"><span class="symbol">📊</span><h3>مؤشرات التجربة</h3><p>الأداء والدخول والحفظ واستقرار الخدمات.</p></div><div class="admin-card"><span class="symbol">💡</span><h3>اقتراحات الطلاب</h3><p>جمع الأفكار وتحليلها وترتيب أولوياتها.</p></div><div class="admin-card"><span class="symbol">🗓️</span><h3>التقارير الشهرية</h3><p>تقرير منفصل عن كل شهر من أشهر التجربة.</p></div><div class="admin-card"><span class="symbol">🏁</span><h3>التقييم النهائي</h3><p>مراجعة معايير الأمان والجودة قبل الإطلاق العام.</p></div></div>
+    <div class="panel">
+     <h3>إدارة الإطلاق التجريبي</h3>
+     <div class="notice">الخطة المستهدفة: إطلاق تجريبي لمدة أربعة أشهر بعد استكمال الوظائف الأساسية واختبار الأمان.</div>
+     <p>لا يُفتح التسجيل العام قبل التأكد من جاهزية الحسابات وقواعد البيانات وحماية بيانات الطلاب.</p>
+    </div>
    </div>
-   <div class="owner-content" id="page-settings"><div class="admin-cards"><div class="admin-card"><span class="symbol">🧭</span><h3>إدارة هيكل EduWorld</h3><p>الأقسام وترتيبها وسجل التغييرات.</p></div><div class="admin-card"><span class="symbol">👑</span><h3>مركز سيادة المالك</h3><p>القرارات والصلاحيات والاعتمادات.</p></div><div class="admin-card"><span class="symbol">⚙️</span><h3>إعدادات المنصة</h3><p>السنة الدراسية واللغة وسياسات الاستخدام.</p></div></div></div>
+
+   <!-- settings -->
+   <div class="owner-content" id="page-settings">
+    <div class="panel">
+     <h3>إعدادات وهيكل المنصة</h3>
+     <p>إدارة المراحل والصفوف والمواد والمسارات التعليمية وترتيبها واعتمادها من المالك فقط.</p>
+     <div class="notice">إدارة الهيكل الفعلية وحفظ التغييرات تحتاج إلى ربط قاعدة البيانات.</div>
+    </div>
+   </div>
+
   </div>
  </div>
-</section>
-</div>
-<div id="toast" style="position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#172957;color:#fff;padding:12px 18px;border-radius:13px;box-shadow:var(--shadow);z-index:50;font-size:13px;transition:.25s">هذه وظيفة تجريبية في نموذج التصميم، ولم يتم ربطها بالخدمات بعد.</div>
-<script>
-function showView(name){
- if(name==='owner' && !window.eduOwnerAuthenticated) name='ownerLogin';
- document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
- const el=document.getElementById(name+'View'); if(el) el.classList.add('active');
- window.scrollTo({top:0,behavior:'smooth'});
- document.getElementById('sidebar')?.classList.remove('mobile-open');
-}
-function demoNotice(){
- const t=document.getElementById('toast');t.style.opacity='1';t.style.transform='translate(-50%,0)';
- clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>{t.style.opacity='0';t.style.transform='translate(-50%,20px)'},2600);
-}
-const titles={overview:'نظرة عامة',students:'الطلاب والتسجيل والقبول',content:'إدارة المناهج والمحتوى',exams:'الاختبارات والامتحانات',ai:'إدارة الذكاء الاصطناعي',competitions:'المسابقات والجوائز',support:'خدمة الطلاب والدعم',notifications:'الإشعارات والإعلانات',languages:'اللغات والترجمة',design:'التصميم والهوية البصرية',reports:'التقارير والإحصائيات',security:'الأمان والصلاحيات',backup:'النسخ الاحتياطي والاستعادة',monitor:'مراقبة أداء المنصة',beta:'مركز إدارة الإطلاق التجريبي',settings:'إعدادات وهيكل المنصة'};
-document.querySelectorAll('.side-btn[data-target]').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('.side-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
- document.querySelectorAll('.owner-content').forEach(p=>p.classList.remove('active'));
- document.getElementById('page-'+btn.dataset.target)?.classList.add('active');
- document.getElementById('ownerTitle').textContent=titles[btn.dataset.target]||'لوحة المالك';
- document.getElementById('sidebar').classList.remove('mobile-open');
-}));
-const cards=[['👥','التسجيل والقبول','مراجعة طلبات الطلاب','students'],['📚','المحتوى التعليمي','الكتب والمناهج والدروس','content'],['📝','الاختبارات','الامتحانات وبنك الأسئلة','exams'],['✨','الذكاء الاصطناعي','المراجعة والاعتماد','ai'],['🏆','المسابقات','الجوائز والشهادات','competitions'],['🧪','الإطلاق التجريبي','متابعة الأشهر الأربعة','beta']];
-const holder=document.getElementById('quickAdmin');
-cards.forEach(c=>{const b=document.createElement('button');b.className='admin-card';b.innerHTML=`<span class="symbol">${c[0]}</span><h3>${c[1]}</h3><p>${c[2]}</p>`;b.onclick=()=>document.querySelector(`.side-btn[data-target="${c[3]}"]`).click();holder.appendChild(b)});
+</section><script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
-const DEFAULT_STUDY_TASKS = [
- {id:1,title:'مراجعة المعادلات',day:'الأحد',done:true},
- {id:2,title:'فهم درس الطاقة',day:'الاثنين',done:false},
- {id:3,title:'قراءة وتلخيص',day:'الثلاثاء',done:false},
- {id:4,title:'مراجعة مفردات الإنجليزية',day:'الأربعاء',done:false}
-];
-let studyTasks = [];
-function showMessage(message){
- const t=document.getElementById('toast');t.textContent=message;t.style.opacity='1';t.style.transform='translate(-50%,0)';
- clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>{t.style.opacity='0';t.style.transform='translate(-50%,20px)';t.textContent='هذه وظيفة تجريبية في النموذج.'},2800);
-}
-function saveNotebook(){
- const text = document.getElementById('notebookText').value;
- try{
-  localStorage.setItem('eduworld_demo_notebook', text);
-  showMessage('تم حفظ المفكرة على هذا الجهاز.');
- }catch(e){ showMessage('تعذر الحفظ في هذا المتصفح.'); }
-}
-function clearNotebook(){
- document.getElementById('notebookText').value='';
- try{localStorage.removeItem('eduworld_demo_notebook');}catch(e){}
- showMessage('تم مسح المفكرة من هذا الجهاز.');
-}
-function persistStudyTasks(){
- try{localStorage.setItem('eduworld_demo_study_tasks', JSON.stringify(studyTasks));}
- catch(e){showMessage('تعذر حفظ الخطة في هذا المتصفح.');}
-}
-function renderStudyTasks(){
- const list=document.getElementById('studyTaskList');
- const empty=document.getElementById('studyPlanEmpty');
- if(!list) return;
- list.innerHTML='';
- empty.style.display=studyTasks.length?'none':'block';
- studyTasks.forEach(task=>{
-  const row=document.createElement('div');
-  row.className='lesson';
-  row.style.gap='10px';
-  const check=document.createElement('input');
-  check.type='checkbox';check.checked=!!task.done;check.setAttribute('aria-label','تحديد إنجاز المهمة');
-  check.style.width='19px';check.style.height='19px';check.style.accentColor='#4263eb';check.style.flexShrink='0';
-  check.addEventListener('change',()=>{task.done=check.checked;persistStudyTasks();renderStudyTasks();});
-  const info=document.createElement('div');info.className='lesson-info';
-  const title=document.createElement('strong');title.textContent=task.title;
-  if(task.done) title.style.textDecoration='line-through';
-  const day=document.createElement('small');day.textContent=task.day+(task.done?' • مكتملة':' • لم تكتمل');
-  info.append(title,day);
-  const del=document.createElement('button');del.className='btn btn-outline';del.textContent='حذف';del.style.padding='7px 10px';del.style.fontSize='11px';
-  del.addEventListener('click',()=>{studyTasks=studyTasks.filter(x=>x.id!==task.id);persistStudyTasks();renderStudyTasks();});
-  row.append(check,info,del);list.appendChild(row);
- });
- const done=studyTasks.filter(t=>t.done).length;
- const percent=studyTasks.length?Math.round(done/studyTasks.length*100):0;
- document.getElementById('studyProgressLabel').textContent=percent+'%';
- document.getElementById('studyProgressBar').style.width=percent+'%';
-}
-function addStudyTask(){
- const input=document.getElementById('newTaskTitle');
- const title=input.value.trim();
- if(!title){showMessage('اكتب اسم المهمة أولاً.');input.focus();return;}
- const day=document.getElementById('newTaskDay').value;
- studyTasks.push({id:Date.now(),title,day,done:false});
- input.value='';persistStudyTasks();renderStudyTasks();
- showMessage('تمت إضافة المهمة إلى خطتك.');
-}
-document.getElementById('newTaskTitle')?.addEventListener('keydown',e=>{if(e.key==='Enter')addStudyTask();});
-try{
- document.getElementById('notebookText').value=localStorage.getItem('eduworld_demo_notebook')||'';
- const saved=localStorage.getItem('eduworld_demo_study_tasks');
- studyTasks=saved?JSON.parse(saved):DEFAULT_STUDY_TASKS;
- if(!Array.isArray(studyTasks)) studyTasks=DEFAULT_STUDY_TASKS;
-}catch(e){studyTasks=DEFAULT_STUDY_TASKS;}
-renderStudyTasks();
-</script>
+import {
+  getFirestore,
+  collection,
+  addDoc,
+  getDocs,
+  serverTimestamp,
+  query,
+  orderBy
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-<script type="module">
-import {initializeApp} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
-import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-import {getFirestore,collection,addDoc,getDocs,serverTimestamp} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
-
+/*
+  ضع إعدادات Firebase الأصلية الخاصة بمشروعك هنا.
+  لا تنشر مفاتيح سرية أو بيانات دخول في هذا الملف.
+*/
 const firebaseConfig = {
- apiKey: "AIzaSyBkz8f921DspFYj8eOVCgqDwovqy1d8oJI",
- authDomain: "eduworld-fbc28.firebaseapp.com",
- projectId: "eduworld-fbc28",
- storageBucket: "eduworld-fbc28.firebasestorage.app",
- messagingSenderId: "437368019184",
- appId: "1:437368019184:web:a9667754d58cf5d55f4a35"
+  apiKey: "YOUR_FIREBASE_API_KEY",
+  authDomain: "YOUR_PROJECT.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_PROJECT.appspot.com",
+  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+  appId: "YOUR_FIREBASE_APP_ID"
 };
-const OWNER_UID = "3GbcdS6iFqVN2cz9U0GoSyB9uB23";
-let auth, db;
-const loginMessage = () => document.getElementById("ownerLoginMessage");
+
+let firebaseApp;
+let auth;
+let db;
+let firebaseReady = false;
 
 try {
- const app = initializeApp(firebaseConfig);
- auth = getAuth(app);
- db = getFirestore(app);
- window.eduWorldFirebase = {app, auth, db};
-
- onAuthStateChanged(auth, async user => {
-  if (user && user.uid === OWNER_UID) {
-   window.eduOwnerAuthenticated = true;
-   showView("owner");
-   await loadEduBooks();
-  } else {
-   window.eduOwnerAuthenticated = false;
-   if (user) {
-    try { await signOut(auth); } catch (e) {}
-    if (loginMessage()) loginMessage().textContent = "هذا الحساب ليس حساب مالك EduWorld المعتمد.";
-   }
+  if (
+    firebaseConfig.apiKey !== "YOUR_FIREBASE_API_KEY" &&
+    firebaseConfig.projectId !== "YOUR_PROJECT_ID"
+  ) {
+    firebaseApp = initializeApp(firebaseConfig);
+    auth = getAuth(firebaseApp);
+    db = getFirestore(firebaseApp);
+    firebaseReady = true;
   }
- });
-} catch (e) {
- console.error("Firebase initialization error:", e);
- window.eduWorldFirebaseError = e;
- if (loginMessage()) loginMessage().textContent = "تعذر تشغيل Firebase. أعد تحميل الصفحة وحاول مرة أخرى.";
+} catch (error) {
+  console.error("Firebase initialization error:", error);
 }
 
-window.loginEduOwner = async function () {
- const email = document.getElementById("ownerEmail").value.trim();
- const password = document.getElementById("ownerPassword").value;
- const button = document.getElementById("ownerLoginButton");
- const msg = loginMessage();
- if (!email || !password) { msg.textContent = "أدخل البريد وكلمة المرور."; return; }
- if (!auth) { msg.textContent = "Firebase لم يبدأ بشكل صحيح. أعد تحميل الصفحة."; return; }
- button.disabled = true;
- button.textContent = "جارٍ التحقق...";
- msg.textContent = "جارٍ الاتصال بـ Firebase...";
- try {
-  const result = await signInWithEmailAndPassword(auth, email, password);
-  if (result.user.uid !== OWNER_UID) {
-   await signOut(auth);
-   msg.textContent = "هذا الحساب ليس حساب مالك EduWorld المعتمد.";
-  } else {
-   msg.textContent = "تم التحقق من حساب المالك.";
-  }
- } catch (e) {
-  const messages = {
-   "auth/invalid-email": "صيغة البريد الإلكتروني غير صحيحة.",
-   "auth/invalid-credential": "البريد الإلكتروني أو كلمة المرور غير صحيحين.",
-   "auth/too-many-requests": "محاولات كثيرة. انتظر قليلاً ثم حاول.",
-   "auth/network-request-failed": "تعذر الاتصال. تحقق من الإنترنت.",
-   "auth/unauthorized-domain": "عنوان الموقع غير مضاف إلى Authorized domains في Firebase."
-  };
-  msg.textContent = messages[e.code] || ("تعذر تسجيل الدخول: " + (e.code || e.message || "خطأ غير معروف"));
-  console.error("Firebase sign-in error:", e);
- } finally {
-  button.disabled = false;
-  button.textContent = "تسجيل الدخول";
- }
-};
+const $ = (id) => document.getElementById(id);
 
-async function loadEduBooks() {
- const target = document.getElementById("eduFirebaseBooks");
- if (!target) return;
- target.textContent = "جارٍ تحميل الكتب من Firebase...";
- try {
-  const snapshot = await getDocs(collection(db, "books"));
-  target.replaceChildren();
-  if (snapshot.empty) { target.textContent = "لا توجد كتب مسجلة بعد."; return; }
-  snapshot.forEach(docSnap => {
-   const data = docSnap.data();
-   const row = document.createElement("div");
-   row.className = "lesson";
-   row.textContent = [data.name || "كتاب", data.stage || "", data.subject || "", data.status || ""].filter(Boolean).join(" — ");
-   target.appendChild(row);
+window.showView = function(viewName) {
+  document.querySelectorAll(".view").forEach(view => {
+    view.classList.remove("active");
   });
- } catch (e) {
-  console.error("Firestore read error:", e);
-  target.textContent = "تعذر تحميل الكتب. رمز الخطأ: " + (e.code || "غير معروف");
- }
+
+  const views = {
+    public: "publicView",
+    student: "studentView",
+    ownerLogin: "ownerLoginView",
+    owner: "ownerView"
+  };
+
+  const target = $(views[viewName]);
+
+  if (target) {
+    target.classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+};
+
+window.demoNotice = function() {
+  alert("هذا القسم واجهة أولية، وسيتم تشغيله بعد ربط خدمته الفعلية.");
+};
+
+/* ------------------------------
+   تسجيل دخول المالك
+-------------------------------- */
+
+window.loginEduOwner = async function() {
+  const email = $("ownerEmail").value.trim();
+  const password = $("ownerPassword").value;
+  const message = $("ownerLoginMessage");
+  const button = $("ownerLoginButton");
+
+  if (!email || !password) {
+    message.textContent = "اكتب البريد الإلكتروني وكلمة المرور.";
+    return;
+  }
+
+  if (!firebaseReady) {
+    message.textContent = "إعدادات Firebase غير مكتملة.";
+    return;
+  }
+
+  button.disabled = true;
+  message.textContent = "جارٍ التحقق من الحساب...";
+
+  try {
+    const result = await signInWithEmailAndPassword(auth, email, password);
+
+    if (result.user.emailVerified !== true) {
+      await signOut(auth);
+      message.textContent = "يجب التحقق من البريد الإلكتروني أولاً.";
+      return;
+    }
+
+    /*
+      ملاحظة:
+      يجب تأمين صلاحية المالك أيضاً بقواعد Firebase
+      والتحقق من هوية المالك على الخادم.
+      تسجيل الدخول وحده لا يمنح أي مستخدم صلاحية المالك.
+    */
+    const isOwner = await verifyOwnerAccess(result.user.uid);
+
+    if (!isOwner) {
+      await signOut(auth);
+      message.textContent = "هذا الحساب ليس لديه صلاحية المالك.";
+      return;
+    }
+
+    message.textContent = "تم تسجيل الدخول.";
+    showView("owner");
+    await loadEduFirebaseBooks();
+
+  } catch (error) {
+    console.error(error);
+    message.textContent = "تعذر تسجيل الدخول. راجع بيانات الحساب وإعدادات Firebase.";
+  } finally {
+    button.disabled = false;
+  }
+};
+
+/*
+  لا يمكن تأكيد صلاحية المالك بأمان اعتماداً على قيمة UID
+  مخزنة داخل صفحة HTML فقط. هذه الدالة تتطلب إعداد تحقق
+  موثوق من جهة الخادم قبل تفعيل لوحة المالك.
+*/
+async function verifyOwnerAccess(uid) {
+  /*
+    أوقفنا منح صلاحية المالك من المتصفح وحده.
+    أضف لاحقاً تحققاً خادمياً موثوقاً أو Custom Claims.
+  */
+  return false;
 }
 
-window.addEduFirebaseBook = async function () {
- if (!auth?.currentUser || auth.currentUser.uid !== OWNER_UID) {
-  alert("يجب تسجيل الدخول بحساب المالك.");
-  return;
- }
- const name = document.getElementById("eduBookName").value.trim();
- const stage = document.getElementById("eduBookStage").value;
- const subject = document.getElementById("eduBookSubject").value.trim();
- const msg = document.getElementById("eduBookMessage");
- if (!name || !subject) { msg.textContent = "اكتب اسم الكتاب والمادة أولاً."; return; }
- msg.textContent = "جارٍ الحفظ...";
- try {
-  await addDoc(collection(db, "books"), {name, stage, subject, createdAt: serverTimestamp(), status: "draft"});
-  document.getElementById("eduBookName").value = "";
-  document.getElementById("eduBookSubject").value = "";
-  msg.textContent = "تم حفظ بيانات الكتاب كمسودة.";
-  await loadEduBooks();
- } catch (e) {
-  console.error("Firestore write error:", e);
-  msg.textContent = "تعذر الحفظ. رمز الخطأ: " + (e.code || "غير معروف");
- }
+window.logoutEduOwner = async function() {
+  if (auth && auth.currentUser) {
+    try {
+      await signOut(auth);
+    } catch (error) {
+      console.error(error);
+    }
+  }
+
+  showView("public");
 };
 
-window.logoutEduOwner = async function () {
- try { if (auth) await signOut(auth); } catch (e) {}
- window.eduOwnerAuthenticated = false;
- showView("public");
+/* مراقبة حالة المصادقة */
+if (firebaseReady) {
+  onAuthStateChanged(auth, user => {
+    if (!user) {
+      if ($("ownerView").classList.contains("active")) {
+        showView("public");
+      }
+    }
+  });
+}
+
+/* ------------------------------
+   إدارة التنقل داخل لوحة المالك
+-------------------------------- */
+
+const ownerTitles = {
+  overview: "نظرة عامة",
+  students: "إدارة الطلاب",
+  content: "المناهج والمحتوى",
+  exams: "الاختبارات والامتحانات",
+  ai: "الذكاء الاصطناعي",
+  competitions: "المسابقات والجوائز",
+  support: "الدعم والبلاغات",
+  notifications: "الإشعارات والإعلانات",
+  languages: "اللغات والترجمة",
+  design: "التصميم والهوية",
+  reports: "التقارير والإحصائيات",
+  security: "الأمان والصلاحيات",
+  backup: "النسخ الاحتياطي",
+  monitor: "مراقبة الأداء",
+  beta: "الإطلاق التجريبي",
+  settings: "الإعدادات والهيكل"
 };
+
+window.openOwnerPage = function(pageName) {
+  if (!auth || !auth.currentUser) {
+    showView("ownerLogin");
+    return;
+  }
+
+  document.querySelectorAll(".owner-content").forEach(page => {
+    page.classList.remove("active");
+  });
+
+  document.querySelectorAll(".side-btn[data-target]").forEach(button => {
+    button.classList.remove("active");
+  });
+
+  const page = $("page-" + pageName);
+
+  if (page) {
+    page.classList.add("active");
+  }
+
+  const button = document.querySelector(
+    '.side-btn[data-target="' + pageName + '"]'
+  );
+
+  if (button) {
+    button.classList.add("active");
+  }
+
+  $("ownerTitle").textContent = ownerTitles[pageName] || "لوحة المالك";
+  $("sidebar").classList.remove("mobile-open");
+};
+
+document.querySelectorAll(".side-btn[data-target]").forEach(button => {
+  button.addEventListener("click", () => {
+    openOwnerPage(button.dataset.target);
+  });
+});
+
+/* ------------------------------
+   حفظ بيانات الكتب في Firestore
+-------------------------------- */
+
+window.addEduFirebaseBook = async function() {
+  const name = $("eduBookName").value.trim();
+  const stage = $("eduBookStage").value;
+  const subject = $("eduBookSubject").value.trim();
+  const message = $("eduBookMessage");
+
+  if (!name || !subject) {
+    message.textContent = "اكتب اسم الكتاب والمادة.";
+    return;
+  }
+
+  if (!firebaseReady) {
+    message.textContent = "Firebase غير متصل.";
+    return;
+  }
+
+  if (!auth.currentUser) {
+    message.textContent = "سجّل دخول المالك أولاً.";
+    return;
+  }
+
+  try {
+    message.textContent = "جارٍ حفظ بيانات الكتاب...";
+
+    await addDoc(collection(db, "books"), {
+      name,
+      stage,
+      subject,
+      status: "draft",
+      createdAt: serverTimestamp()
+    });
+
+    message.textContent = "تم حفظ بيانات الكتاب كمسودة.";
+    $("eduBookName").value = "";
+    $("eduBookSubject").value = "";
+
+    await loadEduFirebaseBooks();
+
+  } catch (error) {
+    console.error(error);
+    message.textContent = "تعذر الحفظ. تحقق من صلاحيات Firestore.";
+  }
+};
+
+window.loadEduFirebaseBooks = async function() {
+  const container = $("eduFirebaseBooks");
+
+  if (!firebaseReady || !auth.currentUser) {
+    container.textContent = "سجّل دخول المالك واتصل بـ Firebase.";
+    return;
+  }
+
+  container.textContent = "جارٍ تحميل الكتب...";
+
+  try {
+    const booksQuery = query(
+      collection(db, "books"),
+      orderBy("createdAt", "desc")
+    );
+
+    const snapshot = await getDocs(booksQuery);
+
+    if (snapshot.empty) {
+      container.textContent = "لا توجد كتب مسجلة حتى الآن.";
+      return;
+    }
+
+    const table = document.createElement("table");
+    table.className = "table";
+
+    const header = document.createElement("tr");
+
+    ["اسم الكتاب", "المرحلة", "المادة", "الحالة"].forEach(text => {
+      const th = document.createElement("th");
+      th.textContent = text;
+      header.appendChild(th);
+    });
+
+    table.appendChild(header);
+
+    snapshot.forEach(documentSnapshot => {
+      const book = documentSnapshot.data();
+      const row = document.createElement("tr");
+
+      [book.name, book.stage, book.subject, book.status].forEach(value => {
+        const cell = document.createElement("td");
+        cell.textContent = value || "—";
+        row.appendChild(cell);
+      });
+
+      table.appendChild(row);
+    });
+
+    container.replaceChildren(table);
+
+  } catch (error) {
+    console.error(error);
+    container.textContent = "تعذر تحميل الكتب. راجع صلاحيات قاعدة البيانات.";
+  }
+};
+
+/* ------------------------------
+   خطة المذاكرة المحلية
+-------------------------------- */
+
+const TASK_STORAGE_KEY = "eduworld_study_tasks_v1";
+
+function getTasks() {
+  try {
+    return JSON.parse(localStorage.getItem(TASK_STORAGE_KEY)) || [];
+  } catch {
+    return [];
+  }
+}
+
+function saveTasks(tasks) {
+  localStorage.setItem(TASK_STORAGE_KEY, JSON.stringify(tasks));
+}
+
+function renderTasks() {
+  const tasks = getTasks();
+  const list = $("studyTaskList");
+
+  list.replaceChildren();
+
+  if (!tasks.length) {
+    list.textContent = "لم تضف مهاماً بعد.";
+  }
+
+  tasks.forEach((task, index) => {
+    const row = document.createElement("div");
+    row.className = "lesson";
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = task.done;
+    checkbox.addEventListener("change", () => {
+      const updated = getTasks();
+      updated[index].done = checkbox.checked;
+      saveTasks(updated);
+      renderTasks();
+    });
+
+    const info = document.createElement("div");
+    info.className = "lesson-info";
+
+    const title = document.createElement("strong");
+    title.textContent = task.title;
+
+    const day = document.createElement("small");
+    day.textContent = task.day;
+
+    if (task.done) {
+      title.style.textDecoration = "line-through";
+      title.style.color = "#8490a5";
+    }
+
+    info.append(title, day);
+
+    const remove = document.createElement("button");
+    remove.className = "btn btn-outline";
+    remove.textContent = "حذف";
+    remove.addEventListener("click", () => {
+      const updated = getTasks();
+      updated.splice(index, 1);
+      saveTasks(updated);
+      renderTasks();
+    });
+
+    row.append(checkbox, info, remove);
+    list.appendChild(row);
+  });
+
+  const done = tasks.filter(task => task.done).length;
+  const percentage = tasks.length
+    ? Math.round((done / tasks.length) * 100)
+    : 0;
+
+  $("studyProgressLabel").textContent = percentage + "%";
+  $("studyProgressBar").style.width = percentage + "%";
+}
+
+window.addStudyTask = function() {
+  const title = $("newTaskTitle").value.trim();
+  const day = $("newTaskDay").value;
+
+  if (!title) {
+    alert("اكتب اسم المهمة أولاً.");
+    return;
+  }
+
+  const tasks = getTasks();
+
+  tasks.push({
+    title,
+    day,
+    done: false,
+    createdAt: Date.now()
+  });
+
+  saveTasks(tasks);
+  $("newTaskTitle").value = "";
+  renderTasks();
+};
+
+/* ------------------------------
+   المفكرة المحلية
+-------------------------------- */
+
+const NOTEBOOK_KEY = "eduworld_private_notebook_v1";
+
+function loadNotebook() {
+  $("notebookText").value = localStorage.getItem(NOTEBOOK_KEY) || "";
+}
+
+window.saveNotebook = function() {
+  localStorage.setItem(
+    NOTEBOOK_KEY,
+    $("notebookText").value
+  );
+
+  alert("تم الحفظ على هذا الجهاز.");
+};
+
+window.clearNotebook = function() {
+  if (!confirm("هل تريد مسح نص المفكرة؟")) return;
+
+  $("notebookText").value = "";
+  localStorage.removeItem(NOTEBOOK_KEY);
+};
+
+/* ------------------------------
+   تشغيل أولي
+-------------------------------- */
+
+renderTasks();
+loadNotebook();
+
+if (!firebaseReady) {
+  console.warn("EduWorld يعمل حالياً دون اتصال Firebase.");
+}
+
 </script>
 
+</div>
 </body>
 </html>
